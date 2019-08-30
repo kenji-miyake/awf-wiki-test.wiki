@@ -77,6 +77,8 @@ In general, working groups will work via the ROS Discourse and via GitLab issues
 Most technical discussions are expected to happen in these locations (with a bias towards GitLab for more in-depth technical discussions and any decision making).
 Working groups can and do hold regular teleconferences as a way to speed up discussions and keep all interested parties up to date on recent activities.
 
+## Working group list
+
 The currently active working groups are:
 
 - [Autoware working group](autoware-working-group)
@@ -86,3 +88,9 @@ The currently active working groups are:
 - [Vehicle interfaces working group](vehicle-interfaces-working-group)
 
 See [this page](working-group-leader-responsibilities) for a description of the responsibilities of working group leaders.
+
+## Working group meetings calendar
+
+See the below calendar for the schedule of upcoming working group meetings.
+
+<iframe src="https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
