@@ -1,0 +1,34 @@
+The maps working group...
+
+# Working group leaders
+
+- [Brian Holt](https://discourse.ros.org/u/Brian_Holt) (Parkopedia)
+- [Ryohsuke Mitsudome](https://discourse.ros.org/u/mitsudome-r) (Tier IV)
+
+
+# Working group goals
+
+The goals of the Maps Working Group are:
+
+1. 
+
+
+# Current activities
+
+The Maps Working Group is currently
+
+For more information and current works-in-progress, see 
+
+
+# Meeting minutes
+
+- [2019/08/15](https://discourse.ros.org/t/autoware-maps-wg-meeting-5/10267)
+- [2019/08/09](https://discourse.ros.org/t/autoware-maps-wg-meeting-minutes-1-aug-2019/10179/4)
+- [2019/08/01](https://discourse.ros.org/t/autoware-maps-wg-meeting-minutes-1-aug-2019/10179)
+- [2019/07/24](https://discourse.ros.org/t/autoware-maps-and-map-formats-working-group-meeting-minutes-24-july-2019/10059)
+
+
+# How to participate
+
+The Maps Working Group announces its meetings on the [ROS Discourse in the Autoware category](https://discourse.ros.org/c/autoware).
+Keep an eye on that category for the next meeting announcement, then simply join the meeting to participate.
