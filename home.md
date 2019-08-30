@@ -91,8 +91,4 @@ See [this page](working-group-leader-responsibilities) for a description of the 
 
 ## Working group meetings calendar
 
-See the below calendar for the schedule of upcoming working group meetings.
-
-<figure class="video_container">
-<iframe src="https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
-</figure>
+See the [Autoware Foundation working groups calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo) for the schedule of upcoming working group meetings.
