@@ -1,25 +1,69 @@
-The Autoware Specification is a set of documents that define what Autoware is.
-It defines many aspects of Autoware, including:
+# Autoware Foundation open-source projects
 
-- what Autoware is capable of as a self-driving framework,
-- what the architecture of an Autoware implementation must be,
-- what modules make up an Autoware implementation and what their interfaces are, and
-- what a hardware platform must provide to allow an Autoware implementation to execute correctly.
+The Autoware Foundation manages several projects related to self-driving vehicles.
+The most well-known is [Autoware.AI](https://gitlab.com/autowarefoundation/autoware.ai), the first generation of the Autoware open-source framework for self-driving vehicles.
+[Autoware.Auto](https://gitlab.com/autowarefoundation/autoware.auto) is the next generation of Autoware, built on ROS 2 and following best practices and standards with an eye to being as production-ready as possible for an open-source project.
 
-The above is not an exhaustive list.
+Forming the foundation of these projects is the [Autoware Specification](https://gitlab.com/autowarefoundation/autoware-specification), which defines what Autoware is and enables multiple implementations, both open- and closed-source, to be compatible.
 
 
-# Specification process
+# Project structure
 
-To be done.
+The Autoware Foundation's open-source project structure is based on [the technical governance structure of the Apache Foundation](https://www.apache.org/foundation/governance/#technical).
 
-Participation in this process is open to all.
-You do not need to be a member of the Autoware Foundation.
+## Technical Steering Committee
+
+The Technical Steering Committee, made up of representatives of the premium members of the Autoware Foundation, sets the technical direction for Foundation activities.
+For the software projects, this generally involves setting technical milestones to be achieved and the order in which to achieve them.
+
+
+## Project Management Committee
+
+The Autoware Foundation's open-source projects are overseen by the Project Management Committee (PMC).
+The PMC is responsible for selecting committers and for approving a release of the project.
+The PMC is also responsible for providing progress updates to the TSC in its monthly meetings.
+
+Currently the Autoware Foundation only has one PMC overseeing all projects.
+However as the number of projects grows, we expect to also grow the number of PMCs to match.
+
+The current members of the Project Management Committee are:
+
+- Geoffrey Biggs (Tier IV, Inc.) @gbiggs
+- Esteve Fernandez (Apex.AI) @esteve
+
+
+## Committers
+
+The committers are those who have been selected by the PMC to act as day-to-day maintainers of a project.
+Committers perform the following tasks.
+
+- They have write access to the project's repository, allowing them to accept and merge Merge Requests (MRs) from contributors and other contributors.
+- They determine the roadmap for the project, in terms of what should be in each release, when the release should be made, and what the deadlines are for MR submission, MR acceptance, code freeze, etc.
+- They flesh out issues and tasks so that there is a ready supply of tasks for committers and contributors to work on.
+
+The committers for one project are not necessarily committers for another project.
+
+The committers for a project are selected by that project's PMC.
+Usually the PMC chooses committers based on having shown a high level of commitment to a project through a history of valuable contributions.
+The exact criteria that a PMC uses to choose committers varies based on the style and needs of each project.
+
+
+## Contributors
+
+Contributors are anyone else involved in a project.
+There is no formal process for becoming a contributor.
+Simply propose a bug fix or file an issue and you are not a contributor.
+Contributors vary greatly in their degree of commitment to a project.
+While some may be very dedicated, making contributions every day, others may send in one bug fix and never make another contribution, or may contribute by helping others with problems on the ROS Answers site or writing documentation.
+All types of contributors are equally valuable to our open source projects and we encourage anyone to make any level of contribution they see fit, based on their own skills and available time.
 
 
 # Working groups
 
-The Autoware Specification documents are produced and maintained by a set of working groups.
+The Autoware Foundation's activities are managed at a low level by several working groups.
+These working groups produce and maintain the documents that make up the [Autoware Specification](https://gitlab.com/autowarefoundation/autoware-specification/).
+They also guide and contribute to development of the [Autoware reference implementation, Autoware.Auto](https://gitlab.com/autowarefoundation/autoware.auto).
+
 There is no formal membership of a working group.
 If you wish to participate, choose a working group from the list below and join its next meeting.
 
