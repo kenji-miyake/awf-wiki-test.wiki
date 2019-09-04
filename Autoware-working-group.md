@@ -32,6 +32,7 @@ For more information and current works-in-progress, see the [issues](https://git
 
 # Meeting minutes
 
+- [2019/09/04](autoware-wg-minutes-20190904)
 - [2019/08/22](autoware-wg-minutes-20190822)
 - [2019/08/07](https://discourse.ros.org/t/autoware-working-group-meeting-20190807/10169/4)
 - [2019/07/16](https://discourse.ros.org/t/autoware-working-group-call-for-participation/9786/2)
