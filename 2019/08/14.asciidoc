@@ -1,0 +1,90 @@
+WG RP 14-AUG-2019
+
+- Attendees
+  - Cheng Chen (Autocore)
+  - Yang Zhang (96boards)
+  - Vincent Richard (Kalray)
+  - Stephane Strahm (Kalray)
+  - Geoffrey Biggs (TierIV)
+- Agenda
+  - Scope of the working group
+  - Call for participants and contributions
+  - Alignement with Autoware.Auto
+  - Roadmap and initial steps in 2019 already
+  - AOB and open discussions !
+- Yang
+  - Many people approaching for information on Reference Platform
+  - However people were not aware about this call: Huawei, ARM, eSOL... NXP too
+  - Even very interested
+  - We need to find a best way to involve interest parties
+  - Expectation: De facto usable platform for Autoware.AI and Autoware.Auto
+    - Demo into a car having both code bases running
+    - Code bases available to the relevant gitlab (discussion/link with Geoff necessary)
+  - Two targets platform today
+    - Industrial PC
+    - NVIDIA/x86
+  - Need to create target platform: the Reference Platform
+    - Using silicon from our members
+    - Using software from our members
+  - There will be multiple reference platforms
+    - Today we are promoting NXP/Kalray via Autocore/96boards
+    - Tomorrow, other platforms are coming: Renesas, NXP
+- Stephane
+  - Fully agreed with this introduction
+  - Seeing the working group as the Autoware place to enable reference platforms
+  - To clarify into the presentation of the Working Group
+  - Privilege/Promote of Autoware and foundation members technologies
+  - First step: Autocore/96boards 
+  - Next foreseen steps: Renesas, Xilinx, NXP...
+  - What about: x86/Nvidia as reference platform ?
+- Yang
+  - Ref Paltform must be road testing capable platform (in car)
+  - Power real vehicle on real road
+  - Not supporting only development but validation/testing
+- Stephane
+  - What would be the involvement of the WG actually ?
+- Geoff
+  - Primary goal: define what the HW needs to provide
+  - Alignment with Autoware.Auto
+  - Defined levels of support
+- Stephane
+  - Hardware pre-requisites for Autoware Specifications
+  - Level of functionalities/maturity assessment
+- Geoff
+  - Getting hardware into the testing in the loop
+  - Maintenance facilitation
+- Yang
+  - This is matching the 96boards Automotive Specifications
+  - The work initiated by the WG is here to prove this is going on
+  - We (Autoware) wants to promote Kalray accelerator (member, very good offer)
+  - User can still use other accelerators, but Autoware will be supporting Kalray at first
+  - Boards AWF must remain neutral in selecting accelerator
+    - Selection of NXP, Renesas or other, selection of Accelerator...
+    - Up to TSC to decide where to put resources
+- Stephane
+  - What level of support ? what level of promotion ?
+- Geoff
+  - AWF is testing code on those platforms
+  - Responsibility of setting up the board for use cases is up to the user
+  - Proving which Autoware functions is working on which Autoware platforms
+  - Will need to define level of acceptance of platform+software
+  - WG must coordinate the system validation and members to make the acceptance 
+  - WG must define information acceptance, and specfiications
+- Yang
+  - Definition of specs by WG is about silicon, sensors, capabilities
+  - It will take more than one cycle to get it right !
+  - It is helping to have something out first (autocore first steps, and drafted specs) to start with
+  - Having feedback loop, getting them, updates... iterative process
+    - Lidar centric first step
+- Geoff
+  - Focus on .Auto
+  - Not testing .AI on Ref Platform
+- Yang
+  - Agree that RP must support .Auto
+  - To get to that target, we have to be practical and we need to start with .AI
+  - Out-of-the-box experience is a key for success
+  - It is critical that all people interested in RP must attend .Auto WG too to ensure the alignment and expectations
+- Actions
+  - WG to update the presentation of the working group with the discussion elements here
+  - WG to arrange a next meeting and explicitely invite participants (not only with Discourse)
+  - WG must communicate on the timeline for the first steps (autocore platform)
