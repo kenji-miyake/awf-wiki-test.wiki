@@ -23,6 +23,7 @@ For more information and current works-in-progress, see
 # Meeting minutes
 
 - [2019/08/14](https://discourse.ros.org/t/wg-rp-autoware-reference-platform-definition-documentation/9949)
+- [2019/08/14 call notes](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/2019/08/14)
 
 
 # How to participate
