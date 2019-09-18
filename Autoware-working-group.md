@@ -21,7 +21,7 @@ The goals of the Autoware Working Group are:
 1. Manage Autoware.AI through to the end of its life.
 
 
-# Current activities
+# Current activities and how to contribute
 
 The Autoware WG is currently drafting a process for the creation of the Autoware Specification.
 This process itself will be documented as an Autoware Specification.
