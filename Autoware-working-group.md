@@ -45,7 +45,9 @@ For a general list of things being done for Autoware.Auto, see [the project's is
 - [2019/07/16](https://discourse.ros.org/t/autoware-working-group-call-for-participation/9786/2)
 
 
-# How to participate
+# How to participate in meetings
 
 The Autoware Working Group announces its meetings on the [ROS Discourse in the Autoware category](https://discourse.ros.org/c/autoware).
 Keep an eye on that category for the next meeting announcement, then simply join the meeting to participate.
+
+You can also look at [the Autoware Foundation's working groups calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo) for when the upcoming meetings will be held.
