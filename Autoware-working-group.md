@@ -27,7 +27,13 @@ The Autoware WG is currently drafting a process for the creation of the Autoware
 This process itself will be documented as an Autoware Specification.
 The process is based on the PEP process with input from the REP process (itself based on the PEP process) and the Internet Engineering Task Force's RFC process.
 
-For more information and current works-in-progress, see the [issues](https://gitlab.com/autowarefoundation/autoware-specification/issues) and [merge requests](https://gitlab.com/autowarefoundation/autoware-specification/merge_requests) on the [Autoware Specification repository](https://gitlab.com/autowarefoundation/autoware-specification/).
+For more information and current works-in-progress for specifications, see the [issues](https://gitlab.com/autowarefoundation/autoware-specification/issues) and [merge requests](https://gitlab.com/autowarefoundation/autoware-specification/merge_requests) on the [Autoware Specification repository](https://gitlab.com/autowarefoundation/autoware-specification/).
+
+The Autoware WG is also driving development of Autoware.Auto to achieve the [milestones defined by the Autoware Foundation's TSC](https://gitlab.com/groups/autowarefoundation/-/milestones).
+
+The work for the first milestone is [divided up into a set of epics](https://gitlab.com/groups/autowarefoundation/-/issues?milestone_title=Waypoint+following); look at these epics to find specific tasks that need to be done for each and find a task that you want to contribute to. Some of the epics have GitLab issues or MRs referenced, which indicates that they are being actively worked on. Others do not yet, but this does not mean they are not available for contributing to. Although each epic has an assigned driver, this does not mean that no one else can work on it. If you are interested, just start contributing discussion, code, documentation, or whatever else you can provide. Begin by commenting on an epic or issue with your interest in contributing, then get started right away; you do not need to wait for someone to agree to you contributing or to provide detailed instructions.
+
+For a general list of things being done for Autoware.Auto, see [the project's issues overview](https://gitlab.com/groups/autowarefoundation/autoware.auto/-/issues) and [merge requests overview](https://gitlab.com/groups/autowarefoundation/autoware.auto/-/merge_requests).
 
 
 # Meeting minutes
