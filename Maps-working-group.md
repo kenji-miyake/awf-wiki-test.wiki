@@ -10,7 +10,14 @@ The maps working group...
 
 The goals of the Maps Working Group are:
 
-1. 
+* Define the HDMap architecture for Autoware.Auto
+* Physical Storage Format
+* Internal Map Model
+* HDMap API
+* Map Creation / Editor
+* HDMap Conversion / Supporting Various HDMap Formats
+* Integration with Simulators
+* Computational Cost / Resource Usage
 
 
 # Current activities
@@ -32,3 +39,4 @@ For more information and current works-in-progress, see
 
 The Maps Working Group announces its meetings on the [ROS Discourse in the Autoware category](https://discourse.ros.org/c/autoware).
 Keep an eye on that category for the next meeting announcement, then simply join the meeting to participate.
+You can also check meetings from this [Google Calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo)
