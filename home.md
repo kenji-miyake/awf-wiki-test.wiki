@@ -85,6 +85,11 @@ The currently active working groups are:
 - [Maps working group](maps-working-group)
 - [Reference platform working group](reference-platform-working-group)
 - [Simulators working group](simulators-working-group)
+
+Some working groups are currently inactive. While inactive, their subject area is covered by one of the existing working groups.
+A working group may be reactivated if its topics begin swamping another working group's time.
+The currently inactive working groups are:
+
 - [Vehicle interfaces working group](vehicle-interfaces-working-group)
 
 See [this page](working-group-leader-responsibilities) for a description of the responsibilities of working group leaders.
