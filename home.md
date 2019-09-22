@@ -97,3 +97,17 @@ See [this page](working-group-leader-responsibilities) for a description of the 
 ## Working group meetings calendar
 
 See the [Autoware Foundation working groups calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo) for the schedule of upcoming working group meetings.
+
+## Starting a new working group
+
+In general, anyone is welcome to propose a new working group to the Autoware Foundation's TSC.
+However, to prevent dividing discussion unnecessarily we prefer not to start a new working group for a topic unless that topic is flooding one of the existing working groups.
+If you feel that a particular topic needs to be discussed, begin by raising it one of the two core working groups (depending on if it is software- or hardware-related).
+If the discussion time in that working group's meeting is not enough, then propose to the TSC that a new working group is formed for that topic.
+
+If you propose a working group, it is generally assumed that you will be the leader of that working group.
+See [this page](working-group-leader-responsibilities) for a description of the responsibilities of working group leaders.
+A working group must have a minimum of one leader.
+However, in order to ensure the working group remains active even if a leader becomes temporarily unavailable, we prefer that each working group has at least two leaders.
+The leader(s) of a working group do not need to be TSC representatives or even Autoware Foundation member employees.
+We do require, though, that at least one TSC representative is regularly attending the working group meetings in order to provide the activity reports to the TSC.
