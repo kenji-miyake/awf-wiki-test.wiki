@@ -81,9 +81,9 @@ Working groups can and do hold regular teleconferences as a way to speed up disc
 
 The currently active working groups are:
 
-- [Autoware working group](autoware-working-group)
+- [Autoware working group](autoware-working-group) (core working groups for software)
+- [Reference platform working group](reference-platform-working-group) (core working group for hardware)
 - [Maps working group](maps-working-group)
-- [Reference platform working group](reference-platform-working-group)
 - [Simulators working group](simulators-working-group)
 
 Some working groups are currently inactive. While inactive, their subject area is covered by one of the existing working groups.
