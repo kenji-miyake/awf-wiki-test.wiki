@@ -28,6 +28,7 @@ For more information and current works-in-progress, see
 
 
 # Meeting minutes
+- [2019/09/12](https://discourse.ros.org/t/autoware-maps-working-group-2019-09-12/10597/7)
 - [2019/08/29](https://discourse.ros.org/t/autoware-maps-working-group-meeting-6/10407)
 - [2019/08/15](https://discourse.ros.org/t/autoware-maps-wg-meeting-5/10267)
 - [2019/08/09](https://discourse.ros.org/t/autoware-maps-wg-meeting-minutes-1-aug-2019/10179/4)
