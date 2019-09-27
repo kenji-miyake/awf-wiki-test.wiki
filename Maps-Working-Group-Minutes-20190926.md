@@ -14,8 +14,10 @@
 - Will be creating pages to organize Use Cases and Requirements in this Map Working Group Wiki as well 
 
 # Autoware Hackathon
-- Porting some nodes from Autoware.ai to Autoware.auto
-  - We have set up rosbridge and started working on some nodes
+- Porting some nodes from autoware.ai stack to Autoware.auto
+  - We have updated the stack to 18.04, set up ros1bridge, and started working on some nodes.
+  - Individuals started to work on individual nodes
+
 
 # Open Map Sample
 - Angelo made some car park maps (lanelet2 maps)
