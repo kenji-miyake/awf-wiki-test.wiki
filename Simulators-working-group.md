@@ -10,7 +10,7 @@ The Simulators Working Group...
 
 The goals of the Simulators Working Group are:
 
-1. 
+1. Define the Simulation test pipeline for Autoware.Auto.
 
 
 # Current activities
