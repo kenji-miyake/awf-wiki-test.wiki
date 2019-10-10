@@ -25,16 +25,20 @@
   - Are there any original tags? -> Yes, and they can be accessed as Attribute Map using Lanelet2 API. Most of the taggings should be following Lanelet2 conventions
 
 # MR in Autoware
-- There are still 11 MR related to Lanelet2
+- MRs for Lanelet2
+  - There are still 11 MRs that needs to be merged
   - among 11, 8 are just for GUI settings, so main MR are 3 three left
   - anyone who is interested, feel free to review the code
   - No MR for OpenPlanner
     - Hatem may have been busy and wasn't able to make it in time 
-- There are few MR about GNSS
+- MRs for Map Coordinates
   - The MR adds (lat/lon) = (0,0) origin to convert GNSS message into xyz coordinate for Simulators
   - We probably should support general origin, and follow REP105 https://www.ros.org/reps/rep-0105.html
 - There are no Autoware.auto MRs related to Maps
   - There still needs a lot more features before merging Map features. 
+
+# Other Comments
+- Please add comments to https://discourse.ros.org/t/autoware-map-wg-hd-map-functional-requirements/10788/2 for more detailed requirements. 
 
 # Next Meeting
 - Held on Oct. 24 as planned
