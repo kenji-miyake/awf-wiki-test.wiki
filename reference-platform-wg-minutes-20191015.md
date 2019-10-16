@@ -1,8 +1,1 @@
-# Meeting 2019-10-15 Reference Platform Working Group Call #2
-
-## Agenda
-- Introduction of the role of the Reference Platform Working Group
-- Process
-- Requirements
-- Initial Reference Platform
-- AOB
+See https://discourse.ros.org/t/autoware-reference-platform-working-group-meeting-2/10946/2?u=sstrahm
