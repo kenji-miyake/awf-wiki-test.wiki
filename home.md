@@ -98,6 +98,8 @@ See [this page](working-group-leader-responsibilities) for a description of the 
 
 See the [Autoware Foundation working groups calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo) for the schedule of upcoming working group meetings.
 
+The calendar is [also available in iCal format for import into most calendar tools](https://calendar.google.com/calendar/ical/autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com/public/basic.ics).
+
 ## Starting a new working group
 
 In general, anyone is welcome to propose a new working group to the Autoware Foundation's TSC.
