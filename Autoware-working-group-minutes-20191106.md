@@ -1,5 +1,13 @@
 # Attendees
 
+- Geoffrey Biggs (Tier IV)
+- Kenji Funaoka (Tier IV)
+- Shinpei Kato (Tier IV)
+- Kenji Miyake (Tier IV)
+- Servando Serrano (Linaro)
+- Josh Whitley (AutonomouStuff)
+- Yang Zhang (Linaro/96Boards)
+
 # Discussion
 
 - Meeting report from ROSCon in-person meeting
