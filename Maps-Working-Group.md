@@ -28,6 +28,8 @@ For more information and current works-in-progress, see
 
 
 # Meeting minutes
+- [2019/11/07](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Maps-Working-Group-Minutes-20191107)
+- [2019/10/24](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Maps-Working-Group-Minutes-20191024)
 - [2019/10/10](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Maps-Working-Group-Minutes-20191010)
 - [2019/09/26](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Maps-Working-Group-Minutes-20190926) [Discourse thread](https://discourse.ros.org/t/autoware-maps-working-group-2019-09-26/10784)
 - [2019/09/12](https://discourse.ros.org/t/autoware-maps-working-group-2019-09-12/10597/7)
