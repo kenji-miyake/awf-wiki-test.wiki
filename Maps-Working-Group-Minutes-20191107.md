@@ -29,6 +29,7 @@
     * One way conversion from Parkopedia internal format->OpenDRIVE v1.4H
 
 # Planner Data Structure
+  * [2019.11.07_Planning_Data_Structure_for_Autoware_Maps_WG.pdf](uploads/8b6b4492c7093c62593590e7217fe25c/2019.11.07_Planning_Data_Structure_for_Autoware_Maps_WG.pdf)
   * Lane Planner is already implemented in Lanelet2 library
   * Global Planner may need revisit when we need to support even larger area
     * e.g. only high way graph
