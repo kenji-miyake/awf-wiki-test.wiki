@@ -25,7 +25,10 @@ The Reference Platform Working Group is currently working on
 
 1. Defining its own role and detailing objectives
 2. Defining the methodology for starting the requirements definition
-3. Preparing to welcome the [very first Reference Platform](https://gitlab.com/autowarefoundation/autoware-foundation/-/wiki_pages/Autoware-Reference-Platform-1) (from Autocore + Kalray)
+3. Preparing to welcome the very first Reference Platform  (from Autocore + Kalray)
+  - Design and produce by Autocore: [Autocore PCU](https://github.com/autocore-ai/autocore-pcu-doc)
+  - Running Autoware.AI
+  - Will accelerate AI with Kalray MPPA
 4. Introduction itself to the community
 
 For more information and current works-in-progress, see below's minutes
