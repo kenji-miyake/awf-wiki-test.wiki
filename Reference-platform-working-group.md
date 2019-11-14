@@ -35,6 +35,7 @@ For more information and current works-in-progress, see below's minutes
 
 # Meeting minutes
 
+- [2019/11/13](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/13-NOV-2019)
 - [2019/10/30](https://discourse.ros.org/t/autoware-reference-platform-working-group-meeting-3/11451)
 - [2019/10/15](https://discourse.ros.org/t/autoware-reference-platform-working-group-meeting-2/10946)
 - [2019/08/14](https://discourse.ros.org/t/wg-rp-autoware-reference-platform-definition-documentation/9949)
