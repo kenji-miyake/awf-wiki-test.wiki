@@ -42,7 +42,7 @@ For more information and current works-in-progress, see...
 
 # How to participate in the working group
 
-To receive calendar invites to the working group's meetings, join the Maps and Routing working group's [meeting invite group](https://groups.google.com/a/autoware.org/forum/?hl=en#!forum/autonomy-software-wg-invites). Being a member of this group will ensure you receive calendar invites for all working group meetings. However you _do not_ need to be a member of this group to participate in meetings or working group activities.
+To receive calendar invites to the working group's meetings, join the Maps and Routing working group's [meeting invite group](https://groups.google.com/a/autoware.org/forum/?hl=en#!forum/maps-and-routing-wg-invites). Being a member of this group will ensure you receive calendar invites for all working group meetings. However you _do not_ need to be a member of this group to participate in meetings or working group activities.
 
 You can also look at [the Autoware Foundation's events calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo) for when the upcoming meetings will be held.
 
