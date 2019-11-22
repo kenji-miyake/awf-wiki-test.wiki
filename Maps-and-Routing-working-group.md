@@ -27,6 +27,7 @@ The Maps and Routing working group is currently working on specification related
 For more information and current works-in-progress, see meeting minutes
 
 # Meeting minutes
+- [2019/11/21](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Maps-Working-Group-Minutes-20191121)
 - [2019/11/07](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Maps-Working-Group-Minutes-20191107)
 - [2019/10/24](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Maps-Working-Group-Minutes-20191024)
 - [2019/10/10](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Maps-Working-Group-Minutes-20191010)
