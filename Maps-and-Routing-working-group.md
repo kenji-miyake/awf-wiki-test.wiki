@@ -8,7 +8,7 @@ The maps working group...
 
 # Working group goals
 
-The goals of the Maps Working Group are:
+The goals of the Maps and Routing working group are:
 
 * Define the HDMap architecture for Autoware.Auto
 * Physical Storage Format
@@ -22,9 +22,9 @@ The goals of the Maps Working Group are:
 
 # Current activities
 
-The Maps Working Group is currently working on specification related to map format and map API for Autoware.Auto and is discussing about map use cases and requirements. 
+The Maps and Routing working group is currently working on specification related to map format and map API for Autoware.Auto and is discussing about map use cases and requirements. 
 
-For more information and current works-in-progress, see 
+For more information and current works-in-progress, see...
 
 
 # Meeting minutes
@@ -40,8 +40,11 @@ For more information and current works-in-progress, see
 - [2019/07/24](https://discourse.ros.org/t/autoware-maps-and-map-formats-working-group-meeting-minutes-24-july-2019/10059)
 
 
-# How to participate
+# How to participate in the working group
 
-The Maps Working Group announces its meetings on the [ROS Discourse in the Autoware category](https://discourse.ros.org/c/autoware).
-Keep an eye on that category for the next meeting announcement, then simply join the meeting to participate.
-You can also check meetings from this [Google Calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo)
+To receive calendar invites to the working group's meetings, join the Maps and Routing working group's [meeting invite group](https://groups.google.com/a/autoware.org/forum/?hl=en#!forum/autonomy-software-wg-invites). Being a member of this group will ensure you receive calendar invites for all working group meetings. However you _do not_ need to be a member of this group to participate in meetings or working group activities.
+
+You can also look at [the Autoware Foundation's events calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo) for when the upcoming meetings will be held.
+
+The Maps and Routing working group may announce meetings on the [ROS Discourse in the Autoware category](https://discourse.ros.org/c/autoware).
+Keep an eye on that category for meeting announcements, then simply join the meeting to participate.
