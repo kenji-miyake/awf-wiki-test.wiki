@@ -1,0 +1,52 @@
+The Autonomy Hardware working wroup is responsible for the definition of hardware platforms capable of running Autoware Software. It is a forum for aligning partners, providing information to the community and documenting existing platforms. This working group is open to anyone, including those who are not members of the Autoware Foundation.
+
+Welcome!
+
+# Working group leaders
+
+- [Stephane Strahm](https://discourse.ros.org/u/sstrahm) (Kalray)
+- [Cheng Chen](https://discourse.ros.org/u/cheng.chen) (Autocore)
+
+# Working group goals
+
+The goals of the Autonomy Hardware working group are being refined during the first weeks for fixing and aligning all working groups.
+Initial goals are:
+
+1. Defining platforms requirements
+2. Defining platforms tests
+3. Accompanying partners for Reference Platform development
+4. Synchronizing platform with roadmap software and overall Autoware roadmap (AI, Auto, Demo)
+5. Referencing Reference Platforms for the community (not selling)
+
+
+# Current activities
+
+The Autonomy Hardware working group is currently working on
+
+1. Defining its own role and detailing objectives
+2. Defining the methodology for starting the requirements definition
+3. Preparing to welcome the very first Reference Platform  (from Autocore + Kalray)
+  - Design and produce by Autocore: [Autocore PCU](https://github.com/autocore-ai/autocore-pcu-doc)
+  - Running Autoware.AI
+  - Will accelerate AI with Kalray MPPA
+4. Introduction itself to the community
+
+For more information and current works-in-progress, see the minutes.
+
+# Meeting minutes
+
+- [2019/11/13](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/13-NOV-2019)
+- [2019/10/30](https://discourse.ros.org/t/autoware-reference-platform-working-group-meeting-3/11451)
+- [2019/10/15](https://discourse.ros.org/t/autoware-reference-platform-working-group-meeting-2/10946)
+- [2019/08/14](https://discourse.ros.org/t/wg-rp-autoware-reference-platform-definition-documentation/9949)
+- [2019/08/14 call notes](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/2019/08/14)
+
+
+# How to participate in the working group
+
+To receive calendar invites to the working group's meetings, join the Autonomy Hardware working group's [meeting invite group](https://groups.google.com/a/autoware.org/forum/?hl=en#!members/autonomy-hardware-wg-invites). Being a member of this group will ensure you receive calendar invites for all working group meetings. However you _do not_ need to be a member of this group to participate in meetings or working group activities.
+
+You can also look at [the Autoware Foundation's events calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo) for when the upcoming meetings will be held.
+
+The Autonomy Hardware working group may announce meetings on the [ROS Discourse in the Autoware category](https://discourse.ros.org/c/autoware).
+Keep an eye on that category for meeting announcements, then simply join the meeting to participate.
