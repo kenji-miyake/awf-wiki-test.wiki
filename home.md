@@ -81,9 +81,9 @@ Working groups can and do hold regular teleconferences as a way to speed up disc
 
 The currently active working groups are:
 
-- [Autonomy software working group](autoware-working-group) (core working groups for software)
-- [Autonomy hardware working group](reference-platform-working-group) (core working group for hardware)
-- [Maps and routing working group](maps-working-group) (special-topic working group)
+- [Autonomy software working group](autonomy-software-working-group) (core working group for software)
+- [Autonomy hardware working group](autonomy-hardware-working-group) (core working group for hardware)
+- [Maps and routing working group](maps-and-routing-working-group) (special-topic working group)
 
 Some working groups are currently inactive. While inactive, their subject area is covered by one of the existing working groups.
 A working group may be reactivated if its topics begin swamping another working group's time.
