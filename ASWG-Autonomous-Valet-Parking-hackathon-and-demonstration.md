@@ -9,11 +9,11 @@ The functionality is being developed according to five development milestones, e
 
 The current target is [Milestone #1, "Waypoint following"](https://gitlab.com/groups/autowarefoundation/-/epics/2).
 
-1. https://gitlab.com/groups/autowarefoundation/-/epics/2
-1. https://gitlab.com/groups/autowarefoundation/-/epics/3
-1. https://gitlab.com/groups/autowarefoundation/-/epics/4
-1. https://gitlab.com/groups/autowarefoundation/-/epics/5
-1. https://gitlab.com/groups/autowarefoundation/-/epics/6
+1. [Capabilities milestone 1: Waypoint following](https://gitlab.com/groups/autowarefoundation/-/epics/2)
+1. [Capabilities milestone 2: Parking the car (single-level, empty)](https://gitlab.com/groups/autowarefoundation/-/epics/3)
+1. [Capabilities milestone 3: Parking the car (single-level, occupied)](https://gitlab.com/groups/autowarefoundation/-/epics/4)
+1. [Capabilities milestone 4: Parking the car (single-level, with pedestrians)](https://gitlab.com/groups/autowarefoundation/-/epics/5)
+1. [Capabilities milestone 5: Parking the car (multi-level, with pedestrians)](https://gitlab.com/groups/autowarefoundation/-/epics/6)
 
 
 # Planning workshop
