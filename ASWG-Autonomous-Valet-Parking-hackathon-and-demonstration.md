@@ -46,6 +46,8 @@ The goal of the hackathon is to *polish off* the Autonomous Valet Parking use ca
 Because it is not feasible to be implementing self-driving functionality within four days, the intention is to have the necessary functionality in Autoware.Auto completed before the hackathon starts.
 A simulation of the demonstration location in the LGSVL simulator will be used for testing and development by most developers prior to the hackathon.
 
+The AVP demonstration is aiming to achieve [Capabilities milestone 4](https://gitlab.com/groups/autowarefoundation/-/epics/5).
+
 ## Schedule and location
 
 The hackathon will take place over five days in the week of April 20th, 2020.
