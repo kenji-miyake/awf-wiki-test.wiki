@@ -23,7 +23,15 @@ The goals of the Autonomy Software Working Group are:
 
 # Current activities and how to contribute
 
-The Autonomy Software working group is currently drafting a process for the creation of the Autoware Specification.
+## Autonomous Valet Parking hackathon and demonstration
+
+The main activity the ASWG is currently undertaking is the creation of Autonomous Valet Parking (AVP) functionality in Autoware.Auto, with the goal of demonstrating this functionality in April, 2020.
+For details of this activity, see [the dedicated AVP hackathon and demonstration wiki page](aswg-autonomous-valet-parking-demo).
+
+
+## Autoware Specification
+
+The Autonomy Software working group is leading the creation of the Autoware Specification, and drafting a process for the specification creation and management.
 This process itself will be documented as an Autoware Specification.
 The process is based on the PEP process with input from the REP process (itself based on the PEP process) and the Internet Engineering Task Force's RFC process.
 
