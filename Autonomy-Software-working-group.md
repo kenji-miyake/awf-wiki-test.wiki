@@ -55,7 +55,7 @@ For a general list of things being done for Autoware.Auto, see [the project's is
 - [2019/07/16](https://discourse.ros.org/t/autoware-working-group-call-for-participation/9786/2)
 
 
-# How to participate in the working group
+# How to participate in the working group (weekly meeting information)
 
 To receive calendar invites to the working group's meetings, join the Autonomy Software working group's [meeting invite group](https://groups.google.com/a/autoware.org/forum/?hl=en#!forum/autonomy-software-wg-invites). Being a member of this group will ensure you receive calendar invites for all working group meetings. However you _do not_ need to be a member of this group to participate in meetings or working group activities.
 
