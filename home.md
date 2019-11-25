@@ -58,6 +58,13 @@ While some may be very dedicated, making contributions every day, others may sen
 All types of contributors are equally valuable to our open source projects and we encourage anyone to make any level of contribution they see fit, based on their own skills and available time.
 
 
+# Autoware Foundation events calendar
+
+The [Autoware Foundation events calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo) provides a schedule of upcoming events hosted by the Autoware Foundation.
+
+The calendar is [also available in iCal format for import into most calendar tools](https://calendar.google.com/calendar/ical/autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com/public/basic.ics).
+
+
 # Working groups
 
 The Autoware Foundation's activities are managed at a low level by several working groups.
