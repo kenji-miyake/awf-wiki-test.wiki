@@ -16,6 +16,12 @@ The current target is [Milestone #1, "Waypoint following"](https://gitlab.com/gr
 1. [Capabilities milestone 5: Parking the car (multi-level, with pedestrians)](https://gitlab.com/groups/autowarefoundation/-/epics/6)
 
 
+# Development management
+
+The AVP hackathon and demonstration is being managed by the Autonomy Software Working Group.
+Anyone who is commited to providing something for the demonstration, or anyone who is interested in participating, should [join the ASWG's weekly meeting](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Autonomy-Software-working-group#how-to-participate-in-the-working-group).
+
+
 # Planning workshop
 
 On December 10th, 2019, the Autoware Foundation is conducting a one-day workshop led by the Autonomy Software Working Group and hosted by Apex.AI in Palo Alto, California.
