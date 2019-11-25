@@ -26,7 +26,7 @@ The goals of the Autonomy Software Working Group are:
 ## Autonomous Valet Parking hackathon and demonstration
 
 The main activity the ASWG is currently undertaking is the creation of Autonomous Valet Parking (AVP) functionality in Autoware.Auto, with the goal of demonstrating this functionality in April, 2020.
-For details of this activity, see [the dedicated AVP hackathon and demonstration wiki page](aswg-autonomous-valet-parking-demo).
+For details of this activity, see [the dedicated AVP hackathon and demonstration wiki page](ASWG-Autonomous-Valet-Parking-hackathon-and-demonstration).
 
 
 ## Autoware Specification
