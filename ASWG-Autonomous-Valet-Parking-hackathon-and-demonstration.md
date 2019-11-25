@@ -68,7 +68,7 @@ The demonstration itself being held at the AutonomouStuff parking lot, which is 
 - The Velodyne driver will be the one developed originally for Autoware.Auto by Apex.AI and being pushed to the `ros-drivers` repository for ROS 2.
 - Localisation will be performed using the deterministic NDT implementation currently being proposed for Autoware.Auto by Apex.AI.
 - Obstacle detection will be based on the euclidean clustering implementation present in Autoware.Auto.
-- Planning will use a new behaviour-tree-based planning architecture provided by Tier IV.
+- Planning will use a planner provided by Embotech.
 - Motion control will use a deterministic implementation of MPC provided by Christopher Ho and Apex.AI.
 - The vehicle interface will be provided by AutonomouStuff, who have just recently completed a ROS 2 version of their PACMod driver and considering a port of their Speed and Steering Control software stack.
 - The map format used will be OpenDrive.
