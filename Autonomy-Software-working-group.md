@@ -83,3 +83,6 @@ Discussion for the Autonomy Software working group happens in the following plac
 
 - Technical discussion about particular features and bugs should be done in the GitLab issue tracker for the project and repository in question. See [the software project groups](#software-projects) for where these live.
 - General discussion should be held in the [dedicated Autoware category at the ROS Discourse](https://discourse.ros.org/c/autoware).
+- Note that the [meeting invite group](https://groups.google.com/a/autoware.org/forum/?hl=en#!forum/autonomy-software-wg-invites) is **not** used for discussion.
+  It is only used for managing event invitations.
+  Discussion is disabled for this group.
