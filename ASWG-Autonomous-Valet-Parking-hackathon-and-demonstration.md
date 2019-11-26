@@ -19,7 +19,7 @@ The current target is [Milestone #1, "Waypoint following"](https://gitlab.com/gr
 # Development management
 
 The AVP hackathon and demonstration is being managed by the Autonomy Software Working Group.
-Anyone who is commited to providing something for the demonstration, or anyone who is interested in participating, should [join the ASWG's weekly meeting](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Autonomy-Software-working-group#how-to-participate-in-the-working-group).
+Anyone who is commited to providing something for the demonstration, or anyone who is interested in participating, should [join the ASWG's weekly meeting](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Autonomy-Software-working-group#how-to-participate-in-the-working-group). For meeting times, see [the Autoware Foundation's events calendar](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/home#autoware-foundation-events-calendar).
 
 
 # Planning workshop
