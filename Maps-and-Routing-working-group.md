@@ -42,9 +42,35 @@ For more information and current works-in-progress, see meeting minutes
 
 # How to participate in the working group
 
+## Working group meetings
+
+The Maps and Routing working group meets every two weeks.
+The meeting time rotates through three time zones to give fair coverage to the whole world.
+
 To receive calendar invites to the working group's meetings, join the Maps and Routing working group's [meeting invite group](https://groups.google.com/a/autoware.org/forum/?hl=en#!forum/maps-and-routing-wg-invites). Being a member of this group will ensure you receive calendar invites for all working group meetings. However you _do not_ need to be a member of this group to participate in meetings or working group activities.
 
 You can also look at [the Autoware Foundation's events calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo) for upcoming meetings.
 
 The Maps and Routing working group may announce meetings on the [ROS Discourse in the Autoware category](https://discourse.ros.org/c/autoware).
 Keep an eye on that category for meeting announcements, then simply join the meeting to participate.
+
+## Software projects
+
+The Maps and Routing working group contributes to the Autoware.AI and Autoware.Auto projects.
+
+Autoware.AI lives in a collection of GitLab repositories under [the Autoware.AI group](https://gitlab.com/autowarefoundation/autoware.ai).
+
+Autoware.Auto lives in a collection of GitLab repostories under [the Autoware.Auto group](https://gitlab.com/autowarefoundation/autoware.auto).
+
+Both projects are fully open-source and welcome contributions from anyone.
+Open an issue against the appropriate project to request a feature or open a merge request to add a new feature or fix a bug.
+
+## Discussion
+
+Discussion for the Maps and Routing working group happens in the following places.
+
+- Technical discussion about particular features and bugs should be done in the GitLab issue tracker for the project and repository in question. See [the software project groups](#software-projects) for where these live.
+- General discussion should be held in the [dedicated Autoware category at the ROS Discourse](https://discourse.ros.org/c/autoware).
+- Note that the [meeting invite group](https://groups.google.com/a/autoware.org/forum/?hl=en#!forum/maps-and-routing-wg-invites) is **not** used for discussion.
+  It is only used for managing event invitations.
+  Discussion is disabled for this group.
