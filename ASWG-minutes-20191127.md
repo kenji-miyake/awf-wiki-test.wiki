@@ -102,7 +102,7 @@
 - Apex.AI (Dejan) to get the physical properties of the car, or AutonomouStuff (Josh) if they cannot.
 - Parkopedia is best positioned to provide the safety case.
 - We need to define in detail the AVP application requirements, and how we will specify where to drop off the car, where to park, etc.
-  - Parkopedia has a proposal defining the required maneouvres, drop-off zone and pick-up zone.
+  - Parkopedia has [a proposal defining the required maneouvres, drop-off zone and pick-up zone](uploads/b1e43de138390e16f45572eacdad23a0/2019.11.21_Next_developments_in_Autoware_Maps.pdf).
   - Parkopedia already has an app (based on ROS 1) for controlling the AVP application, which they may be able to offer for controlling the demo.
   - The German automobile manufacturers association has defined five phases through which AVP proceeds.
 - The ISO standard for AVP that is under preparation is focused on the relationship between the various actors in the AVP application, such as the vehicle and the traffic management system, to manage things like knowing if a vehicle can fit in a carpark, if there is a space available, where it is, etc.
