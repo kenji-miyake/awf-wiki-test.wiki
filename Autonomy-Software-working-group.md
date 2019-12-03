@@ -46,6 +46,7 @@ For a general list of things being done for Autoware.Auto, see [the project's is
 
 # Meeting minutes
 
+- [2019/12/03](ASWG-minutes-20191203)
 - [2019/11/27](ASWG-minutes-20191127)
 - [2019/11/06](Autoware-working-group-minutes-20191106)
 - [2019/11/01 (ROSCon meeting)](Autoware-working-group-minutes-20191101)
