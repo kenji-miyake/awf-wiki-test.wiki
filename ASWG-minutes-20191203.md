@@ -37,13 +37,13 @@
   - Brian Shin, Sandro Merkli
   - **Action taken**: Still waiting on information from Brian
 - Elicitate ROS 2 sensor driver status
-  - Dejan Pangercic, Josh Whitley
+  - Esteve Fernandez, Josh Whitley
   - **Action taken**: Still need to verify the hardware that will be used on the demo
 - Capture data from the AutonomouStuff carpark using available sensors
-  - Dejan Pangercic, Josh Whitley
+  - Esteve Fernandez, Josh Whitley
   - **Action taken**: Waiting on the above task
 - Get the physical properties of the car
-  - Dejan Pangercic
+  - Esteve Fernandez
   - **Action taken**: No update
 
 
