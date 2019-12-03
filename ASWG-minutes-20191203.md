@@ -13,6 +13,8 @@
 
 ## Action items
 
+- Prepare a list of contributors who can be assigned MRs to review
+  - Geoff, Josh
 - Provide interfaces relating planning for the workshop next week as a GitLab issue for discussion
   - Sandro
 
