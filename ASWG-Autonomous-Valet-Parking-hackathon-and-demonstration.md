@@ -33,7 +33,23 @@ The goals of this workshop are:
 2) Design the system architecture to the point of node allocations
 
 This will be planned for an early morning (in Los Angeles) start, beginning at 6AM local time to accommodate those from European and East Coast time zones who wish to join remotely better.
-Details for how to join remotely will be provided closer to the date.
+To join remotely, you can use the following teleconference information:
+
+```
+Zoom Meeting
+https://zoom.us/j/719194905
+Meeting ID: 719 194 905
+
+One tap mobile
++16699006833,,719194905# US (San Jose)
++19294362866,,719194905# US (New York)
+
+Dial by your location
+        +1 669 900 6833 US (San Jose)
+        +1 929 436 2866 US (New York)
+Meeting ID: 719 194 905
+Find your local number: https://zoom.us/u/aGXaGHcyX
+```
 
 On the same day, Apex.AI is hosting an evening [Autoware meetup](https://www.meetup.com/Mountain-View-Autoware-Meetup/).
 The meetup is a local event and will not be broadcasted.
