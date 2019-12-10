@@ -27,11 +27,12 @@ The Maps and Routing working group is currently working on specification related
 For more information and current works-in-progress, see meeting minutes
 
 # Meeting minutes
-- [2019/11/21](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Maps-Working-Group-Minutes-20191121)
-- [2019/11/07](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Maps-Working-Group-Minutes-20191107)
-- [2019/10/24](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Maps-Working-Group-Minutes-20191024)
-- [2019/10/10](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Maps-Working-Group-Minutes-20191010)
-- [2019/09/26](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Maps-Working-Group-Minutes-20190926) [Discourse thread](https://discourse.ros.org/t/autoware-maps-working-group-2019-09-26/10784)
+- [2019/12/05](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Maps-and-Routing-working-group/Maps-and-Routing-WG-Minutes-20191205)
+- [2019/11/21](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Maps-and-Routing-working-group/Maps-Working-Group-Minutes-20191121)
+- [2019/11/07](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Maps-and-Routing-working-group/Maps-Working-Group-Minutes-20191107)
+- [2019/10/24](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Maps-and-Routing-working-group/Maps-Working-Group-Minutes-20191024)
+- [2019/10/10](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Maps-and-Routing-working-group/Maps-Working-Group-Minutes-20191010)
+- [2019/09/26](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/Maps-and-Routing-working-group/Maps-Working-Group-Minutes-20190926) [Discourse thread](https://discourse.ros.org/t/autoware-maps-working-group-2019-09-26/10784)
 - [2019/09/12](https://discourse.ros.org/t/autoware-maps-working-group-2019-09-12/10597/7)
 - [2019/08/29](https://discourse.ros.org/t/autoware-maps-working-group-meeting-6/10407)
 - [2019/08/15](https://discourse.ros.org/t/autoware-maps-wg-meeting-5/10267)
