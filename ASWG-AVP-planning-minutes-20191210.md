@@ -27,7 +27,7 @@
  - Additional agenda item (Brian Holt): Safety cases from the recent publications in https://avp-project.uk/ can be used as a reference for what we need.
  
 
-## The following diagram (link to PDF) 
+## The following diagram
 # MS1:
  - MotionPlanner2 (Sandro)
  - Localization (from simulation, publish ground truth) (Dmitry)
@@ -67,26 +67,18 @@
  - Once that works expand on the number of parking spots (Ryosuke) 
  - Embotech would need a geometric information as an output 
 
-Architecture diagram including milestones is here in PDF and PNG: Apex.AI, Geoff and Esteve can access here.
-
-
-# TODOs:
- - Explain the LifeCyleNode states better
-    - Look for examples of a LifecycleNode transitioning to the active state based on required topics in callbacks
- - Error management on the node level
- - Josh had problems with the Composable Nodes and LifeCycle nodes
-    - Check why composable nodes and lifecycle nodes can’t be instantiated via ROS 2 Launch
- - https://avp-project.uk/publication-of-safety-documents
+# Action items not tied to a specific milestone:
  - Remove Atom from the Autoware documentation
- - External contributions should be as ROS packages (ROS build arm)
-    - In general implement code in Autoware.Auto, then spun it off => document it
- - Chris has used acado, Sandro asks about casadi
-    - Esteve : uses wrapper package ament_acado => this can be submitted to the build farm
-    - To document this
- - Map box:
- - Split map into HD map and PCD map.
- - PCD map to be published
- - HD map => to be figured out, Lanelet2 is being improved
- - agree on the coordinate transform part
- - hd_map_publisher is currently publishing a binary blob which is then converted back on the Behavior Planner side. How do you convert (memcpy, serialize byte by byte, => there is a written class in LAnelet2 (uses boost serialization).
- - lanelet2_extension => adds modules that are not in the original Lanelet2 repo, also a traffic light class, 
+ - Document how dependencies are managed with the help of the ROS buildfarm
+ - Describe upstream first approach: develop code in Autoware.Auto and then spun it off as much as possible
+
+# Pending issues
+ - Flesh out LifeCycleNodes guidelines with examples
+    - Figure out why Composable nodes and LifeCycle nodes can't be instantiated via ROS 2 Launch
+ - Agree on the coordinate transform part
+ - hd_map_publisher performance. Serialization is binary and neds to be converted back on the Behavior Planner side
+ - Split map into HD map and PCD map
+    - PCD map is published
+    - HD map used as a library via Lanelet2. Extend Lanelet2 library with additional features
+ - Integrate safety documents https://avp-project.uk/publication-of-safety-documents
+ - Design error management on the node level
