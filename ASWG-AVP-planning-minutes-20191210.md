@@ -27,7 +27,7 @@
  - Additional agenda item (Brian Holt): Safety cases from the recent publications in https://avp-project.uk/ can be used as a reference for what we need.
  
 
-## The following diagram ![Autoware.Auto_AVP_Architecture__AAAA_-On-vehicle_stack](uploads/75a36af20e7d945345e1d339e41f5987/Autoware.Auto_AVP_Architecture__AAAA_-On-vehicle_stack.png)
+## Autoware AVP Architecture ![Autoware.Auto_AVP_Architecture__AAAA_-Planning_Workshop_Dec_10](uploads/f671e488c8ef9061f3ae1de61bab5e43/Autoware.Auto_AVP_Architecture__AAAA_-Planning_Workshop_Dec_10.png)
 
 # MS1:
  - MotionPlanner2 (Sandro)
