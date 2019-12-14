@@ -37,7 +37,7 @@
  - Simulation (acc is binary, we need some vehicle dynamic in the simulator) (Dmitry)
  - Simulator docker container (Dmitry)
  - Waypoint paths (Brian Holt)
- - Node to translate from ENU to GPS (?)
+ - Node to translate from ENU to GPS (Esteve)
  - Produce a transform between map origin and vehicle location in ENU coordination (Dmitry)
  - Port robot_pose_ekf from ROS 1 to ROS 2 for the vehicle_state_estimator (Josh)
 
