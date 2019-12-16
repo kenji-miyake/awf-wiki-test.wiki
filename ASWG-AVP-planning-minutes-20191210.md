@@ -56,8 +56,7 @@
 # MS4:  test on the vehicle with the real motion planner and integrate HD map
 - hd_map_producer (Brian Holt)
 - Parking motion planner to take in contstraints from the HD map (Sandro)
-- import HD map from parkopedia into LGSVL sim (Dmitry) => 
-- https://avp-project.uk/downloads
+- import HD map from parkopedia into LGSVL sim (Dmitry) => https://avp-project.uk/downloads
 - Embotech to give Parkopedia tips on how they expect "/lanes" message to look today (Sandro)
 - https://avp-project.uk/path-planning-using-the-osm-xml-map => Embotech to try out this
 - Demo designate three dropoff points then three summon points, one parking spot and hardcode them in the map.
