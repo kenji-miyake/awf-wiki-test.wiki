@@ -7,6 +7,13 @@
 
 ## Agenda
 
+1. Follow up on [tasks from previous meetings](https://gitlab.com/autowarefoundation/autoware-foundation/issues?label_name%5B%5D=aswg_action_item)
+1. AVP demo task management
+   1. Setting of deadline dates for [milestones](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/milestones?utf8=%E2%9C%93&search_title=AVP&state=&sort=)
+   1. Task allocations
+   1. Detailing of tasks for [Milestone 1](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/milestones/23).
+1. Description of the proposed architecture for the AVP demo
+1. Discussion of and decision on coordinate transform(s) used
 
 
 ## Action items
