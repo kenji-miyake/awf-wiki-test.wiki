@@ -18,8 +18,8 @@
 > - Most smart camera is ADAS module.
 > - at Linux platform, V4L2 is generic interface to get image.
 > - Image format maybe different by different sensors, need framework to support transform.
-> - the best solution/framework for transform image format could be GStreamer.
-> - transport image/video stream to different computer board, Gstreamer with hardware support should be much better solution than using ROS/ROS2 to publish image topic. we need avoid transfer raw image by network.
+> - the best solution/framework for transform image format could be GStreamer or OpenCV.
+> - transport image/video stream to different computer board over Eth, Gstreamer with hardware encode/decode should be much better solution than using ROS/ROS2 to publish image topic. we need avoid transfer raw image by network.
 
 
 
@@ -50,7 +50,7 @@
 | I2C(onboard) | GNSS/IMU | NMEA/Cust                                   |
 | PPS Pin      | GNSS     |                                             |
 
-> - Most GPS provide UART interface.
+> - Most GPS provide UART interface. (can use usb-uart for development env.)
 > - Some IMU use CAN bus (2.0 or FD).
 > - ROS application expect /imu /fix  and original data of NMEA.
 > - In many use cases, GPS/IMU are connected to MCU, by using IRQ to process high frequency IMU data.
@@ -110,7 +110,7 @@ Board Architecture:
 
 Reference function design of boards:
 
-![reference board function define](.\ref.png)
+![ref](uploads/f2376ec8efc0e02b680876a03fb1be4e/ref.png)
 
 - considering the capability of current SoC in automotive world, defined several type of boards:
   - P1 which focus on sensor connection and sensor fusion. It could be a kind of gateway or domain controller which has good network capabilities.
@@ -130,7 +130,7 @@ For board hardware interface:
   - Should has solution to synchronize sensors.
 
 - Configuration:
-  - If connect GPS/IMU to MPU, it need 1-2 UART. And need extra UART console for debugging.
+  - If connectint GPS/IMU to MPU, it need 1-2 UART. And need extra UART console for debugging.
   - At least 2 ethernet interface to isolate different LAN.
 
 For MPU side:
@@ -155,7 +155,7 @@ For MPU side:
   - OpenVX
   - Gstreamer encode/decode, support MJPG and H.264/265
   - DNN accelerator
-  - CV accelerator (with OpenCV wrapper?) 
+  - CV accelerator (with OpenCV or OpenVX wrapper) 
   - Neon for ARM
   - OpenMP
 
