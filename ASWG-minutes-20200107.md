@@ -32,4 +32,4 @@ https://gitlab.com/autowarefoundation/autoware-foundation/issues?label_name%5B%5
 
 ### Review of the architecture for [Milestone 1](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/milestones/23)
 
-https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/uploads/cc4600c20b456ede3c441c5aa70e84ce/autoware.auto_avp_demo_milestone_architectures-Milestone_1.png
+![Milestone 1 architecture](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/uploads/cc4600c20b456ede3c441c5aa70e84ce/autoware.auto_avp_demo_milestone_architectures-Milestone_1.png)
