@@ -7,7 +7,7 @@
 - Joe Speed (ADLINK)
 - Liyou Zhou (Arm)
 - Adam Dabrowski (Robotec.AI)
-- Josh Whitley
+- Josh Whitley (AutonomouStuff)
 - Akihiko Tsukuda (eSOL)
 - Ryohsuke Mitsudome (Tier IV)
 - Christopher Ho (Apex.AI)
