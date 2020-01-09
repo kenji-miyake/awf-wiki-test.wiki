@@ -27,7 +27,7 @@
         ```# Target frame specified as a PROJ string for vector map projection target_frame: '+proj=tmerc +lat_0=38.95197911150576 +lon_0=-77.14835128349988 +k=1 +x_0=0 +y_0=0 +units=m +vunits=m' ```
       * PCD must be georeferenced
         * use separate file with origin or use custom PCD with new origin header
-        * PCD + HD Map + launch file?
+        * Autoware.AI uses PCD + HD Map + launch file
         * create Discourse thread to talk about the details
   * hd_map_producer
     * porting loader from Autoware.ai?
