@@ -1,0 +1,44 @@
+# Attendees
+* Ryohsuke
+
+# Discussion Topics
+## AVP in April 
+https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/milestones
+
+### MS1 ###
+no issue related to this WG
+
+### MS2 ###
+
+* Map Provider
+  * https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/issues/183
+  * https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/issues/205
+  * Coordinates: ENU (see [here](https://discourse.ros.org/t/localization-architecture/8602/5) and [here](https://discourse.ros.org/t/georeferencing-pointcloud-map/12454/8))
+  * Message type: https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/issues/136
+  * Service or Topic?
+
+### MS3 ###
+
+* Generate paths from driveable areas to chosen parking spaces
+  * https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/issues/212
+
+### MS4 ###
+
+* HD Map Validation  
+  * https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/issues/190  
+  * Requires colored pointcloud for validation
++ HD Map Producer  
+    + https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/issues/188
+    + needs projection defined
+    + maybe use PROJ Projector (PR to Lanelet2 upstream) https://github.com/fzi-forschungszentrum-informatik/Lanelet2/pull/74
+* Define Planning Messages
+    * https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/issues/191
+    * https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/issues/165
+    * https://drive.google.com/open?id=1OFHzo29OBscus3PeRImSOraB2RPuRKo_UrL4P553tnk
+    * https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/issues/165
+
++ Path Planning using HD Map
+    + https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/issues/192
+
+## About Autoware.auto map library
+* [Discourse Thread](https://discourse.ros.org/t/map-library-for-autoware-auto/11720/)
