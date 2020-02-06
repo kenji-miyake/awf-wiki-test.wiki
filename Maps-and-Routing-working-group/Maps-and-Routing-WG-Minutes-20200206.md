@@ -7,6 +7,7 @@
 # Discussion Topics
 ## Maps and Routing WG Meeting until April
 * Take a vote on whether to do once in two week meeting or pend the meeting until April Demo is over
+* Also needs approval from TSC
 
 ## AVP in April ##
 https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/milestones
