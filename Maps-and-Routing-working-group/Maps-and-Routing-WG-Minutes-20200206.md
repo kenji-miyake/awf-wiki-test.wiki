@@ -1,12 +1,18 @@
 # Attendees
 * Ryohsuke
+* Brian
+* Kenji
+* Simon
 
 # Discussion Topics
-## AVP in April 
+## Maps and Routing WG Meeting until April
+* Take a vote on whether to do once in two week meeting or pend the meeting until April Demo is over
+
+## AVP in April ##
 https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/milestones
 
 ### MS1 ###
-no issue related to this WG
+No issue related to this WG 
 
 ### MS2 ###
 
