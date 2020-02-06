@@ -34,6 +34,7 @@ No issue related to this WG
 * HD Map Validation  
   * https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/issues/190  
   * Requires colored pointcloud for validation
+  * Set pick-up/drop-off zone
 + HD Map Producer  
     + https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/issues/188
     + needs projection defined
