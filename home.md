@@ -30,6 +30,7 @@ The current members of the Project Management Committee are:
 
 - Geoffrey Biggs (Tier IV, Inc.) @gbiggs
 - Esteve Fernandez (Apex.AI) @esteve
+- Josh Whitley (The Autoware Foundation) @JWhitleyWork
 
 
 ## Committers
