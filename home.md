@@ -91,12 +91,12 @@ The currently active working groups are:
 
 - [Autonomy software working group](autonomy-software-working-group) (core working group for software)
 - [Autonomy hardware working group](autonomy-hardware-working-group) (core working group for hardware)
-- [Maps and routing working group](maps-and-routing-working-group) (special-topic working group)
 
 Some working groups are currently inactive. While inactive, their subject area is covered by one of the existing working groups.
 A working group may be reactivated if its topics begin swamping another working group's time.
 The currently inactive working groups are:
 
+- [Maps and routing working group](maps-and-routing-working-group) (special-topic working group)
 - [Vehicle interfaces working group](vehicle-interfaces-working-group)
 - [Simulators working group](simulators-working-group)
 
