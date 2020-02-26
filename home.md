@@ -53,7 +53,7 @@ The exact criteria that a PMC uses to choose committers varies based on the styl
 
 Contributors are anyone else involved in a project.
 There is no formal process for becoming a contributor.
-Simply propose a bug fix or file an issue and you are not a contributor.
+Simply propose a bug fix or file an issue and you are a contributor.
 Contributors vary greatly in their degree of commitment to a project.
 While some may be very dedicated, making contributions every day, others may send in one bug fix and never make another contribution, or may contribute by helping others with problems on the ROS Answers site or writing documentation.
 All types of contributors are equally valuable to our open source projects and we encourage anyone to make any level of contribution they see fit, based on their own skills and available time.
