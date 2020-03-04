@@ -19,6 +19,8 @@ By hardware we mean here:
 
 ## Hardware Collection
 
+***LIST IN-PROGRESS***
+
 | Index | ODD | App Proc | Acc Proc | Sensors | Detailed Specs | Contact |
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 | 1 | **Road conditions**: Assuming a general urban area. There are other cars, pedestrians, traffic lights, other road signs, etc. **Geographic/Environmental conditions**: Assuming conditions under which all sensors and actuators operate normally. Autonomous driving under heavy rain, fog, snow and other hard conditions is not assumed. **Other conditions**: The 3D map and driving route are set in advance. | Intel generic CPU(i7 etc.), ARMv8 | KALRAY MPPA Bostan, Coolidge(planned) | 3D LIDAR x 1, Camera x 1, GNSS x 1 | To be provided |  Akihiko Tsukuda(a-tsukuda@esol.co.jp)|
