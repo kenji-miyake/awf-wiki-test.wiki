@@ -23,15 +23,17 @@ Initial goals are:
 
 The Autonomy Hardware working group is currently working on
 
-1. Defining its own role and detailing objectives
-2. Defining the methodology for starting the requirements definition
-3. Preparing to welcome the very first Reference Platform  (from Autocore + Kalray)
-  - Design and produce by Autocore: [Autocore PCU](https://github.com/autocore-ai/autocore-pcu-doc)
-  - Running Autoware.AI
-  - Will accelerate AI with Kalray MPPA
-4. Introduction itself to the community
+1. Defining its own role and detailing objectives: collection and classification of Reference Hardware per ODD
+2. Defining the methodology for starting the requirements definition: Plan provided to last TSC
+3. List Reference Hardware per ODD (collection of Hardware)
+4. Elaborate commonality (generic Reference Hardware)
+5. Elaborate Validation plan
 
 For more information and current works-in-progress, see the minutes.
+
+# Collection of Reference Hardware - *IN-PROGRESS*
+
+- See [Collection of Autoware Members Hardware Configurations](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/Collection-of-Autoware-Members-Hardware-Configuration)
 
 # Meeting minutes
 
