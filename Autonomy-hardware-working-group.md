@@ -37,6 +37,7 @@ For more information and current works-in-progress, see the minutes.
 
 # Meeting minutes
 
+- [2020/03/04](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/Minutes-of-AHWG-04-MAR-2020)
 - [2019/12/11](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/Miniutes-of-AHWG-11-DEC-2019)
 - [2019/11/13](https://gitlab.com/autowarefoundation/autoware-foundation/wikis/13-NOV-2019)
 - [2019/10/30](https://discourse.ros.org/t/autoware-reference-platform-working-group-meeting-3/11451)
