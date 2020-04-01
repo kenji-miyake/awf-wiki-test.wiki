@@ -1,0 +1,26 @@
+# Hardware Working Group
+
+- Wed 5th Feb
+- Agenda
+  - Lack of traction for the working group
+  - ODD, reference hardware ?
+- Traction, motivated by objectives and goals
+  - What are Hardware Reference Working goals ?
+  - How an open source software community is managing hardware ?
+  - Generating specifications ?
+- TIME TO DEVELOPMENT
+- Who wants to contribute
+- What means being integrated => running a configuration of the Autoware.Auto
+- Contribution against ODD
+- Role of the group
+  - searching for contributor
+  - contributing means
+    - documenting hardware (specs)
+    - porting Autoware (auto ? ai ?)
+    - demonstrating Autoware
+    - creating user guide
+    - providing eco-systems pointers (I/O, SW)
+  - Group to verify inputs from contributor
+  - Group, after acceptance, to help promoting and visibility of the solution
+- What about system view ?
+- Autoware.Auto or .AI .?
