@@ -37,6 +37,7 @@ For more information and current works-in-progress, see the minutes.
 
 # Meeting minutes
 
+- [2020/04/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/Minutes-of-AHWG-01-APR-2020)
 - [2020/03/18] cancelled, due to overlap with TSC
 - [2020/03/04](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/Minutes-of-AHWG-04-MAR-2020)
 - [2020/02/10](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/AHWG-10-FEB-2020)
