@@ -29,7 +29,6 @@ However as the number of projects grows, we expect to also grow the number of PM
 The current members of the Project Management Committee are:
 
 - Geoffrey Biggs (Tier IV, Inc.) @gbiggs
-- Esteve Fernandez (Apex.AI) @esteve
 - Josh Whitley (The Autoware Foundation) @JWhitleyWork
 
 
@@ -91,6 +90,7 @@ The currently active working groups are:
 
 - [Autonomy software working group](autonomy-software-working-group) (core working group for software)
 - [Autonomy hardware working group](autonomy-hardware-working-group) (core working group for hardware)
+- [Operational Design Domain working group](operational-design-domain-working-group) (working group for specifying where and how Autoware can operate)
 
 Some working groups are currently inactive. While inactive, their subject area is covered by one of the existing working groups.
 A working group may be reactivated if its topics begin swamping another working group's time.
