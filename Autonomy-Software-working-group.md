@@ -75,7 +75,7 @@ Keep an eye on that category for meeting announcements, then simply join the mee
 
 ## Software projects
 
-Autoware.AI lives in a collection of GitLab repositories under [the Autoware.AI group](https://gitlab.com/autowarefoundation/autoware.ai).
+Autoware.AI lives in a collection of GitHub repositories under [the Autoware.AI organisation](https://github.com/Autoware-AI).
 
 Autoware.Auto lives in a collection of GitLab repostories under [the Autoware.Auto group](https://gitlab.com/autowarefoundation/autoware.auto).
 
