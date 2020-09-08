@@ -25,7 +25,10 @@ Write all the necessary scenarios in the machine readable format
 
 # Meeting minutes
 
-- 2020/08/19
+- 2020/09/09
+- [2020/09/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/53)
+- [2020/08/25](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/51)
+- [2020/08/19](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/50)
 - [2020/08/11](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/48)
 - [2020/08/04](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/46)
 - [2020/07/29](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/43)
