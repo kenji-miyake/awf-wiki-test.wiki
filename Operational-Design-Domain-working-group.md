@@ -11,21 +11,22 @@
 
 # Working group goals
 
-The goals of the Operational Design Domain Working Group are:
+- The goals of the Operational Design Domain Working Group are:
 
-Design process for defining Operational Design Domain and its scenarios
-Investigate literature on ODD definition and ODD based development
-Create and agree upon the ODD definition template
-Fill in the ODD template with appropriate parameters  
-Design process for defining supporting scenarios for the ODD 
-Investigate literature on ODD based development and Continuous Integration
-Understand existing scenario examples and build a more comprehensive deck
-Reach consensus on machine readable format of the scenarios
-Write all the necessary scenarios in the machine readable format
+    - Design process for defining Operational Design Domain and its scenarios
+    - Investigate literature on ODD definition and ODD based development
+    - Create and agree upon the ODD definition template
+    - Fill in the ODD template with appropriate parameters  
+    - Design process for defining supporting scenarios for the ODD 
+    - Investigate literature on ODD based development and Continuous Integration
+    - Understand existing scenario examples and build a more comprehensive deck
+    - Reach consensus on machine readable format of the scenarios
+    - Write all the necessary scenarios in the machine readable format
 
 # Meeting minutes
 
-- 2020/09/09
+- 2020/09/15
+- [2020/09/09](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/56)
 - [2020/09/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/53)
 - [2020/08/25](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/51)
 - [2020/08/19](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/50)
@@ -49,7 +50,7 @@ To receive calendar invites to the working group's meetings, join the Operationa
 
 You can also look at the [Autoware Foundation's events calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo) for when the upcoming meetings will be held. If you use Google Calendar, you can subscribe to this calendar directly to have it displayed alongside your own calendar events. To do this, click the "+ Google Calendar" link in the bottom right corner of that site. Note that this will not add the events to your own calendar, meaning you may not receive notifications about meetings starting soon. For those not using Google Calendar, you can add the calendar to your own by downloading it as an ICS file and importing that into your calendar software.
 
-The Operational Design Domain working group may announce meetings on the [ROS Discourse in the Autoware category](https://discourse.ros.org/c/autoware). Keep an eye on that category for meeting announcements, then simply join the meeting to participate.
+The Operational Design Domain working group may announce meetings on the [ROS Discourse in the Autoware category](https://discourse.ros.org/t/autoware-odd-working-group-call-for-participation/14986). Keep an eye on that category for meeting announcements, then simply join the meeting to participate.
 
 Discussion
 
