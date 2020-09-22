@@ -2,8 +2,8 @@ The Autonomy Software Working Group is responsible for the overall architecture 
 
 # Working group leaders
 
-- [Geoffrey Biggs](https://discourse.ros.org/u/gbiggs) (Tier IV)
-- [Esteve Fernandez](https://discourse.ros.org/u/esteve) (Apex.AI)
+- [Josh Whitley](https://discourse.ros.org/u/JWhitleyWork) (The Autoware Foundation)
+- [Geoffrey Biggs](https://discourse.ros.org/u/gbiggs) (Open Robotics)
 
 
 # Working group goals
