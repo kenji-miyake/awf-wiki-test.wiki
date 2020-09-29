@@ -7,7 +7,7 @@
 # Working group leaders
 
 - @Igata-ctrl Hiroshi IGATA (Tier IV)
-- TBC
+- @Steve Lemke (LGE)
 
 # Working group goals
 
@@ -25,7 +25,8 @@
 
 # Meeting minutes
 
-- 2020/09/15
+- [2020/09/29](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/61)
+- [2020/09/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/58)
 - [2020/09/09](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/56)
 - [2020/09/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/53)
 - [2020/08/25](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/51)
@@ -44,7 +45,7 @@
 
 # Weekly meeting information
 
-The Operational Design Domain working group meets weekly in a time that rotates through three timezones.
+The Operational Design Domain working group meets weekly.
 
 To receive calendar invites to the working group's meetings, join the Operational Design Domain working group's [meeting invite group](https://groups.google.com/a/autoware.org/d/forum/operational-design-domain-working-group-meeting-invitations). Being a member of this group will ensure you receive calendar invites for all working group meetings. However you do not need to be a member of this group to participate in meetings or working group activities.
 
