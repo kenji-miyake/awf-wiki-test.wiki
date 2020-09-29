@@ -7,7 +7,7 @@
 # Working group leaders
 
 - @Igata-ctrl Hiroshi IGATA (Tier IV)
-- @Steve Lemke (LGE)
+- Steve Lemke (LGE)
 
 # Working group goals
 
