@@ -23,8 +23,10 @@
     - Reach consensus on machine readable format of the scenarios
     - Write all the necessary scenarios in the machine readable format
 
-# Meeting minutes
+# Meeting minutes (The dates are in Japanese Standard Time.)
 
+- [2020/10/13]
+- [2020/10/06](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/64)
 - [2020/09/29](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/61)
 - [2020/09/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/58)
 - [2020/09/09](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/56)
@@ -39,7 +41,7 @@
 - [2020/07/10](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/39)
 - [2020/07/02](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/35)
 
-* The ODD working group shared folder for discussion material is [here](https://drive.google.com/drive/folders/1nhHGuTkLIvmGyuD9dJpy-iqtxIodjwdn). Please click the ask for permission button or contact [Hiroshi Igata](mailto:hiroshi.igata@tier4.jp) if you do not have access to the folder and/or any of the files in there..
+* The ODD working group shared folder for discussion material is [here](https://drive.google.com/drive/folders/1nhHGuTkLIvmGyuD9dJpy-iqtxIodjwdn). Please click the ask for permission button or contact [Hiroshi Igata](mailto:hiroshi.igata@tier4.jp) if you do not have access to the folder and/or any of the files in there.
 
 # How to participate in the working group
 
