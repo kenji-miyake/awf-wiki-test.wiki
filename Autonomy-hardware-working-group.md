@@ -4,6 +4,10 @@ Welcome !
 
 # Working group leaders
 
+- Rod Watt
+- Joe Speed
+
+Previous Leaders
 - [Stephane Strahm](https://discourse.ros.org/u/sstrahm) (Kalray)
 - [Cheng Chen](https://discourse.ros.org/u/cheng.chen) (Autocore)
 
