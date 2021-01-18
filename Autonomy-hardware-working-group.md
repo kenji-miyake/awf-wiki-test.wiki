@@ -2,7 +2,7 @@ The Autonomy Hardware working wroup is responsible for the definition of hardwar
 
 Welcome !
 
-# Working group leaders
+# Working Group Leaders
 
 - Rod Watt (Arm)
 - Joe Speed (AdLink)
@@ -11,7 +11,7 @@ Previous Leaders
 - [Stephane Strahm](https://discourse.ros.org/u/sstrahm) (Kalray)
 - [Cheng Chen](https://discourse.ros.org/u/cheng.chen) (Autocore)
 
-# Working group goals
+# Working Group Goals
 
 The goals of the Autonomy Hardware working group are being refined during the first weeks for fixing and aligning all working groups.
 Initial goals are:
@@ -23,7 +23,7 @@ Initial goals are:
 5. Referencing Reference Platforms for the community (not selling)
 
 
-# Current activities
+# Current Activities
 
 The Autonomy Hardware working group is currently working on
 
@@ -39,7 +39,7 @@ For more information and current works-in-progress, see the minutes.
 
 - See [Collection of Autoware Members Hardware Configurations](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/Collection-of-Autoware-Members-Hardware-Configuration)
 
-# Meeting minutes
+# Meeting Minutes
 
 - [2020/04/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/Minutes-of-AHWG-01-APR-2020)
 - [2020/03/18] cancelled, due to overlap with TSC
