@@ -69,7 +69,7 @@ You can also look at the [Autoware Foundation's events calendar](https://calenda
 
 The Operational Design Domain working group may announce meetings on the [ROS Discourse in the Autoware category](https://discourse.ros.org/t/autoware-odd-working-group-call-for-participation/14986). Keep an eye on that category for meeting announcements, then simply join the meeting to participate.
 
-Discussion
+# Discussion
 
 Discussion for the Autonomy Software working group happens in the following places.
 
