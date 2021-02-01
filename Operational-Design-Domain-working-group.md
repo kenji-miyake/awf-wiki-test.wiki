@@ -71,7 +71,7 @@ The Operational Design Domain working group may announce meetings on the [ROS Di
 
 # Discussion
 
-Discussion for the Autonomy Software working group happens in the following places.
+Discussion for the Operational Design Domain working group happens in the following places.
 
 - Technical discussion should be done in the GitLab issue tracker for the project and repository in question.
 - General discussion should be held in the [dedicated Autoware category at the ROS Discourse](https://discourse.ros.org/c/autoware).
