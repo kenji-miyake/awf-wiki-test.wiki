@@ -23,8 +23,25 @@
     - Reach consensus on machine readable format of the scenarios
     - Write all the necessary scenarios in the machine readable format
 
-# Meeting minutes (The dates are in Japanese Standard Time.)
+# Achievements since July, 2020
 
+- Identified [AWF document which describes the importance of ODD based development](https://drive.google.com/drive/folders/1nhHGuTkLIvmGyuD9dJpy-iqtxIodjwdn). 
+- Literature search for ODD definition and its process.
+　　　　- One of the most important literature was [A Framework for Automated Driving System Testable Cases and Scenarios](https://www.nhtsa.gov/sites/nhtsa.dot.gov/files/documents/13882-automateddrivingsystems_092618_v1a_tag.pdf).
+- Designed [ODD for Cargo Delivery and AVP](https://docs.google.com/spreadsheets/d/1ksGOQ9U5y19nQmZ5Vx73CHHhgTwFX2fq/edit#gid=2106477006), for comparison.
+- [Compared scenario description formats](https://docs.google.com/spreadsheets/d/1T974NPZdB3g_ntaWnyAGHQiUhEPUSz8y_QmGqenBo0Q/edit#gid=0).
+- Reached consensus on the simulation usage in cargo delivery development.
+    - First step : Adopt Tier IV's GUI scenario editor, test runner, and planning simulator.
+        - Tier IV format is based on OpenScenario 1.0 with some enhancements.
+        - These tools are being made open sourced for use in Autoware community.
+    - Second step : Integrate LGSVL via XML-RPC adapter and discuss more abstract scenario formats. 
+- Shared use case scenario list from Tier IV-Yamaha factory parts delivery project (video).
+- Working group members are creating the machine readable scenarios form the list. 
+
+# Meeting minutes
+
+- (The dates are in Japanese Standard Time.)
+- [2020/02/09](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/98)
 - [2021/02/02](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/96)
 - [2021/01/26](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/95)
 - [2021/01/19](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/93)
