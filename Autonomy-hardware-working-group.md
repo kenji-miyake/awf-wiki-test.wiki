@@ -5,7 +5,7 @@ Welcome !
 # Working Group Leaders
 
 - Rod Watt (Arm)
-- Joe Speed (AdLink)
+- [Joe Speed](https://discourse.ros.org/u/joespeed/) (AdLink)
 
 Previous Leaders
 - [Stephane Strahm](https://discourse.ros.org/u/sstrahm) (Kalray)
