@@ -40,7 +40,7 @@ For more information and current works-in-progress, see the minutes.
 - See [Collection of Autoware Members Hardware Configurations](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/Collection-of-Autoware-Members-Hardware-Configuration)
 
 # Meeting Minutes
-
+- [2021 meeting agenda & minutes in google doc](https://docs.google.com/document/d/1vKcIpyg1w2Tri4d3kN_x2-lWDVufONq-MWZfgw6sVA0/edit?usp=sharing)
 - [2020/04/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/Minutes-of-AHWG-01-APR-2020)
 - [2020/03/18] cancelled, due to overlap with TSC
 - [2020/03/04](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/Minutes-of-AHWG-04-MAR-2020)
