@@ -17,21 +17,6 @@ The Technical Steering Committee, made up of representatives of the premium memb
 For the software projects, this generally involves setting technical milestones to be achieved and the order in which to achieve them.
 
 
-## Project Management Committee
-
-The Autoware Foundation's open-source projects are overseen by the Project Management Committee (PMC).
-The PMC is responsible for selecting committers and for approving a release of the project.
-The PMC is also responsible for providing progress updates to the TSC in its monthly meetings.
-
-Currently the Autoware Foundation only has one PMC overseeing all projects.
-However as the number of projects grows, we expect to also grow the number of PMCs to match.
-
-The current members of the Project Management Committee are:
-
-- Geoffrey Biggs (Tier IV, Inc.) @gbiggs
-- Josh Whitley (The Autoware Foundation) @JWhitleyWork
-
-
 ## Committers
 
 The committers are those who have been selected by the PMC to act as day-to-day maintainers of a project.
@@ -89,13 +74,13 @@ Working groups can and do hold regular teleconferences as a way to speed up disc
 The currently active working groups are:
 
 - [Autonomy software working group](autonomy-software-working-group) (core working group for software)
+- [Autonomy hardware working group](autonomy-hardware-working-group) (core working group for hardware)
 - [Operational Design Domain working group](operational-design-domain-working-group) (working group for specifying where and how Autoware can operate)
 
 Some working groups are currently inactive. While inactive, their subject area is covered by one of the existing working groups.
 A working group may be reactivated if its topics begin swamping another working group's time.
 The currently inactive working groups are:
 
-- [Autonomy hardware working group](autonomy-hardware-working-group) (core working group for hardware)
 - [Maps and routing working group](maps-and-routing-working-group) (special-topic working group)
 - [Vehicle interfaces working group](vehicle-interfaces-working-group)
 - [Simulators working group](simulators-working-group)
