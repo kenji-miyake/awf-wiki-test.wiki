@@ -51,8 +51,7 @@ The calendar is [also available in iCal format for import into most calendar too
 # Working groups
 
 The Autoware Foundation's activities are managed at a low level by several working groups.
-These working groups produce and maintain the documents that make up the [Autoware Specification](https://gitlab.com/autowarefoundation/autoware-specification/).
-They also guide and contribute to development of the [Autoware reference implementation, Autoware.Auto](https://gitlab.com/autowarefoundation/autoware.auto).
+They guide and contribute to development of the [Autoware reference implementation, Autoware.Auto](https://gitlab.com/autowarefoundation/autoware.auto).
 
 There is no formal membership of a working group.
 If you wish to participate, choose a working group from the list below and join its next meeting.
