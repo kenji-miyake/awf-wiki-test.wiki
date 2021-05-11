@@ -3,7 +3,6 @@ The Autonomy Software Working Group is responsible for the overall architecture 
 # Working group leaders
 
 - [Josh Whitley](https://discourse.ros.org/u/JWhitleyWork) (The Autoware Foundation)
-- [Geoffrey Biggs](https://discourse.ros.org/u/gbiggs) (Open Robotics)
 
 
 # Working group goals
@@ -31,15 +30,7 @@ For details of this activity, see [the dedicated AVP hackathon and demonstration
 
 ## Autoware Specification
 
-The Autonomy Software working group is leading the creation of the Autoware Specification, and drafting a process for the specification creation and management.
-This process itself will be documented as an Autoware Specification.
-The process is based on the PEP process with input from the REP process (itself based on the PEP process) and the Internet Engineering Task Force's RFC process.
-
-For more information and current works-in-progress for specifications, see the [issues](https://gitlab.com/autowarefoundation/autoware-specification/issues) and [merge requests](https://gitlab.com/autowarefoundation/autoware-specification/merge_requests) on the [Autoware Specification repository](https://gitlab.com/autowarefoundation/autoware-specification/).
-
-The Autonomy Software working group is also driving development of Autoware.Auto to achieve the [milestones defined by the Autoware Foundation's TSC](https://gitlab.com/groups/autowarefoundation/-/milestones).
-
-The work for the first milestone is [divided up into a set of epics](https://gitlab.com/groups/autowarefoundation/-/issues?milestone_title=Waypoint+following); look at these epics to find specific tasks that need to be done for each and find a task that you want to contribute to. Some of the epics have GitLab issues or MRs referenced, which indicates that they are being actively worked on. Others do not yet, but this does not mean they are not available for contributing to. Although each epic has an assigned driver, this does not mean that no one else can work on it. If you are interested, just start contributing discussion, code, documentation, or whatever else you can provide. Begin by commenting on an epic or issue with your interest in contributing, then get started right away; you do not need to wait for someone to agree to you contributing or to provide detailed instructions.
+The Autonomy Software working group drives development of Autoware.Auto to achieve the [milestones defined by the Autoware Foundation's TSC](https://gitlab.com/groups/autowarefoundation/-/milestones).
 
 For a general list of things being done for Autoware.Auto, see [the project's issues overview](https://gitlab.com/groups/autowarefoundation/autoware.auto/-/issues) and [merge requests overview](https://gitlab.com/groups/autowarefoundation/autoware.auto/-/merge_requests).
 
@@ -64,11 +55,7 @@ For a general list of things being done for Autoware.Auto, see [the project's is
 
 ## Weekly meeting information
 
-The Autonomy Software working group meets weekly in a time that rotates through three timezones.
-
-To receive calendar invites to the working group's meetings, join the Autonomy Software working group's [meeting invite group](https://groups.google.com/a/autoware.org/forum/?hl=en#!forum/autonomy-software-wg-invites). Being a member of this group will ensure you receive calendar invites for all working group meetings. However you _do not_ need to be a member of this group to participate in meetings or working group activities.
-
-You can also look at [the Autoware Foundation's events calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo) for when the upcoming meetings will be held. If you use Google Calendar, you can subscribe to this calendar directly to have it displayed alongside your own calendar events. To do this, click the "+ Google Calendar" link in the bottom right corner of that site. Note that this will *not* add the events to your own calendar, meaning you may not receive notifications about meetings starting soon. For those not using Google Calendar, you can add the calendar to your own by downloading it as an ICS file and importing that into your calendar software.
+The Autonomy Software working group meets weekly in a time that rotates through three timezones. For meeting information, see the [the Autoware Foundation's events calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo) for when the upcoming meetings will be held. If you use Google Calendar, you can subscribe to this calendar directly to have it displayed alongside your own calendar events. To do this, click the "+ Google Calendar" link in the bottom right corner of that site. Note that this will *not* add the events to your own calendar, meaning you may not receive notifications about meetings starting soon. For those not using Google Calendar, you can add the calendar to your own by downloading it as an ICS file and importing that into your calendar software.
 
 The Autonomy Software working group may announce meetings on the [ROS Discourse in the Autoware category](https://discourse.ros.org/c/autoware).
 Keep an eye on that category for meeting announcements, then simply join the meeting to participate.
