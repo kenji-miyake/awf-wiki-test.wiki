@@ -28,11 +28,9 @@ The main activity the ASWG is currently undertaking is the creation of Autonomou
 For details of this activity, see [the dedicated AVP hackathon and demonstration wiki page](ASWG-Autonomous-Valet-Parking-hackathon-and-demonstration).
 
 
-## Autoware Specification
+## ASWG Work Items
 
-The Autonomy Software working group drives development of Autoware.Auto to achieve the [milestones defined by the Autoware Foundation's TSC](https://gitlab.com/groups/autowarefoundation/-/milestones).
-
-For a general list of things being done for Autoware.Auto, see [the project's issues overview](https://gitlab.com/groups/autowarefoundation/autoware.auto/-/issues) and [merge requests overview](https://gitlab.com/groups/autowarefoundation/autoware.auto/-/merge_requests).
+The Autonomy Software working group drives development of Autoware.Auto to achieve the [milestones defined by the Autoware Foundation's TSC](https://gitlab.com/groups/autowarefoundation/-/milestones). For a general list of things being done for Autoware.Auto, see [the project's issues overview](https://gitlab.com/groups/autowarefoundation/autoware.auto/-/issues) and [merge requests overview](https://gitlab.com/groups/autowarefoundation/autoware.auto/-/merge_requests).
 
 
 # Meeting minutes
