@@ -9,10 +9,6 @@ The Autonomy Software Working Group is responsible for the overall architecture 
 
 The goals of the Autonomy Software Working Group are:
 
-1. Manage the creation of the Autoware Specification.
-   - Create and maintain the specification production process and rules.
-   - Manage the design of the overall architecture of Autoware.
-   - Bring together the products of the specialised working groups and ensure they are cohesive.
 1. Manage the development of Autoware.Auto, the reference implementation of the Autoware Specification.
    - Manage the code quality maintenance processes, such as code reviews and test coverage.
    - Coordinate cross-functionality infrastructure, such as release processes, Docker images, continuous integration infrastructure, etc.
