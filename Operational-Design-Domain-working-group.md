@@ -36,7 +36,7 @@
         - These tools are being made open sourced for use in Autoware community.
     - Second step : Integrate LGSVL via ZeroMQ adapter and discuss more abstract scenario formats. 
 - Shared [use case scenario list](https://docs.google.com/spreadsheets/d/1aXBVfG2ZS0ZpdrXneD9oKcIVJPP_2C3MuwQoo0uIPTU/edit#gid=1448275877) from Tier IV-Yamaha factory parts delivery project ([video](https://www.youtube.com/watch?v=RvEMZ0EBYts)).
-- Working group members are creating the machine readable scenarios form the list onto the [Gitlab repository](https://gitlab.com/autowarefoundation/operational-design-domains).
+- Working group members have created the machine readable scenarios form the list onto the [Gitlab repository](https://gitlab.com/autowarefoundation/operational-design-domains).
 - Tier IV has open-sourced [the scenario simulation framework](https://tier4.github.io/scenario_simulator_v2/) which is used in ODD WG including GUI scenario editor, scenario runner and the planning simulator. 
 
 # Meeting minutes
