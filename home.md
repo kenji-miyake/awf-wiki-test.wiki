@@ -80,7 +80,7 @@ The currently inactive working groups are:
 
 - [Maps and routing working group](maps-and-routing-working-group) (special-topic working group)
 - [Vehicle interfaces working group](vehicle-interfaces-working-group)
-- [Simulators working group](simulators-working-group)
+- [Simulation working group](Simulation-working-group)
 
 See [this page](working-group-leader-responsibilities) for a description of the responsibilities of working group leaders.
 
