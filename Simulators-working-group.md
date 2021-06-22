@@ -1,23 +1,32 @@
-The Simulators Working Group...
+The Simulation Working Group
 
 # Working group leaders
 
-- [Masaya Kataoka](https://discourse.ros.org/u/Masaya_KATAOKA) (Tier IV)
-- [Brian Shin](https://discourse.ros.org/u/bshin-lge) (LGE)
+- Wojciech Jaworski (Robotec.AI)
+- Joseph Fernando (ARM)
 
 
 # Working group goals
 
-The goals of the Simulators Working Group are:
+The goals of the Simulation Working Group are:
 
-1. Define the Simulation test pipeline for Autoware.Auto.
+1. Define the reference architecture for E2E simulation pipelines spanning scenario generation,
+simulation and safety assessment
+1. Define open interfaces between various tools (e.g scenario generation and simulation) and solutions (e.g. map assets) for integration into E2E pipeline
+1. Develop, document and apply reference E2E pipeline implementations to Autoware.Auto CI/CD
+1. Define minimum performance metrics of tools and solutions to achieve required simulation accuracy
+1. Application of safety metrics to continuously assess and improve AD safety
+1. Application and optimization of E2E pipeline tools and solutions to efficiently utilize compute resources
+1. Enable tracking and reporting of simulation results
 
 
 # Current activities
 
-The Simulators Working Group is currently
+The Simulators Working Group is currently working on design of overall architecture of Simulation pipeline and selection and design of components of the simulation pipeline.
 
-For more information and current works-in-progress, see 
+For more information and current works-in-progress, see Discussion tasks on Gitlab:
+
+...
 
 
 # Meeting minutes
