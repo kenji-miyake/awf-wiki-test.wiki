@@ -22,7 +22,7 @@ simulation and safety assessment
 
 # Current activities
 
-The Simulators Working Group is currently working on design of overall architecture of Simulation pipeline and selection and design of components of the simulation pipeline.
+The Simulators Working Group is currently working on design of overall architecture of Simulation Pipeline and selection and design of components of the system. The group will closely cooperate with ODD group in terms of defining requirements/testcases/metrics/ etc. for specific ODD created in Autoware Foundation. 
 
 For more information and current works-in-progress, see Discussion tasks on Gitlab:
 
