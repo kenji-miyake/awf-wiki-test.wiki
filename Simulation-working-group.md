@@ -31,7 +31,7 @@ For more information and current works-in-progress, see Discussion tasks on Gitl
 
 # Meeting minutes
 
-- 
+- [2021/05/26](SimWG-minutes-20210526)
 
 
 # How to participate
