@@ -28,6 +28,7 @@ For more information and current works-in-progress, see Discussion tasks on Gitl
 
 - [Architecture discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1194)
 - [Scenario runner discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1195)
+- [Metrics discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1196)
 
 # Meeting minutes
 
