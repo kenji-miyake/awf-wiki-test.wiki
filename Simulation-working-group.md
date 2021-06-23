@@ -1,4 +1,4 @@
-The Simulation Working Group
+The Simulation Working Group was established to lead the development of reference, integrated E2E simulation pipelines to be used in the advancement of Autoware.Auto
 
 # Working group leaders
 
