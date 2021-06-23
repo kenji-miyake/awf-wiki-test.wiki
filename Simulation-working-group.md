@@ -22,7 +22,7 @@ simulation and safety assessment
 
 # Current activities
 
-The Simulators Working Group is currently working on design of overall architecture of Simulation Pipeline and selection and design of components of the system. The group will closely cooperate with ODD group in terms of defining requirements/testcases/metrics/ etc. for specific ODD created in Autoware Foundation. 
+The Simulation Working Group is currently working on design of overall architecture of Simulation Pipeline and selection and design of components of the system. The group will closely cooperate with ODD group in terms of defining requirements/testcases/metrics/ etc. for specific ODD created in Autoware Foundation. 
 
 For more information and current works-in-progress, see Discussion tasks on Gitlab:
 
@@ -37,5 +37,5 @@ For more information and current works-in-progress, see Discussion tasks on Gitl
 
 # How to participate
 
-The Simulators Working Group announces its meetings on the [ROS Discourse in the Autoware category](https://discourse.ros.org/c/autoware).
+The Simulation Working Group announces its meetings on the [ROS Discourse in the Autoware category](https://discourse.ros.org/c/autoware).
 Keep an eye on that category for the next meeting announcement, then simply join the meeting to participate.
