@@ -38,6 +38,17 @@
 
 ## Open AD Kit 0.5 Execution Status
 
+- Primary objectives
+  - Provide an early baseline for the 1.0 release
+  - Seed developer ecosystem at Arm DevSummit
+  - Use 0.5 as a physical pipe cleaner, having something real even if not functionally complete is better than slideware
+- Work items
+  - End of July  2021
+    - Targeting a monolithic Autoware container including simulator, deployable to R6g instance
+    - Same Autoware container running on target platform (N1SDP)
+    - This acts as a starting point for migrating to a micro-services architecture
+- [ ] AI: Arm are delivering Autoware.auto, Tier4 not compatible with this version.  Need to understand the route forward with this.
 
+-- End of meeting, everything below this line will be discussed in a future meeting  --
 
 ## Open AD Kit 0.6->1.0 Milestone Alignment
