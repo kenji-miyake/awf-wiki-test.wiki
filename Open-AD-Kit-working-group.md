@@ -18,7 +18,7 @@ TBD
 
 # Meeting minutes
 
-- TODO
+- [2021/07/14](OpenADKit-minutes-20210714)
 
 # How to participate
 
