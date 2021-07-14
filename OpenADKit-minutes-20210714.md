@@ -32,9 +32,9 @@
   - Initial focus would be for default images for 1.0 launch, commercial to come later
   - Thoughts are that we will need to maintain a web-store, is this where AWF want to move
   - Open question on where the OS sits that supports this?
-  - [ ] AI: We need to quantify the costs of maintaining the infrastructure
-  - [ ] AI: We need to ensure that there is a free tier for research and enthusiasts to use
-  - [ ] AI: We also need to ensure that the containers can be composed by a standard k8s service.yaml
+- [ ] AI: We need to quantify the costs of maintaining the infrastructure
+- [ ] AI: We need to ensure that there is a free tier for research and enthusiasts to use
+- [ ] AI: We also need to ensure that the containers can be composed by a standard k8s service.yaml
 
 ## Open AD Kit 0.5 Execution Status
 
