@@ -19,6 +19,7 @@ TBD
 # Meeting minutes
 
 - [2021/07/14](OpenADKit-minutes-20210714)
+- [2021/07/01](OpenADKit-minutes-20210701)
 
 # How to participate
 
