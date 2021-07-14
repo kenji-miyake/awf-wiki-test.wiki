@@ -49,6 +49,6 @@
     - This acts as a starting point for migrating to a micro-services architecture
 - [ ] AI: Arm are delivering Autoware.auto, Tier4 not compatible with this version.  Need to understand the route forward with this.
 
--- End of meeting, everything below this line will be discussed in a future meeting  --
+__**End of meeting, everything below this line will be discussed in a future meeting**__
 
 ## Open AD Kit 0.6->1.0 Milestone Alignment
