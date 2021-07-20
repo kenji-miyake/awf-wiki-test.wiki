@@ -51,4 +51,4 @@
 
 __**End of meeting, everything below this line will be discussed in a future meeting**__
 
-## Open AD Kit 0.6->1.0 Milestone Alignment
+## Open AD Kit 0.6->1.0 Milestone Alignment[AWF_Open_AD_Kit_14th_July.pdf](uploads/49afe95f6135bdf6c980482e3a1c538e/AWF_Open_AD_Kit_14th_July.pdf)
