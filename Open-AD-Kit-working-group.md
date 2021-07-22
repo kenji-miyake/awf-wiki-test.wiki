@@ -2,7 +2,7 @@ The Open AD Kit working group will ...
 
 # Working group leaders
 
-- To be voted in during the next meeting
+- Matt Spencer (Arm)
 - To be voted in during the next meeting
 
 # Working group goals
