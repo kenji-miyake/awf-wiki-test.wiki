@@ -9,22 +9,22 @@ The Racing Working Group was established to lead the development of the integrat
 
 The goals of the Racing Working Group are:
 
-1. Bring the Autoware.Auto autonomous driving software stack to autonomous race vehicles like the [F1TENTH racecar](https://f1tenth.org/) or the [Indy Autonomous Challenge racecar](https://www.indyautonomouschallenge.com/).
-2. Create Simulation environments (race vehicles, race tracks) that enable virtual testing of autonomous racecars.
-3. Develop new algorithms for the Autoware.Auto software that operate an autonomous vehicle at at high speeds in racetrack environments. This includes the following:
+1. Bring the Autoware.Auto autonomous driving software stack to autonomous race vehicles like the [F1TENTH racecar](https://f1tenth.org/) or the [Indy Autonomous Challenge racecar](https://www.indyautonomouschallenge.com/).  
+2. Create Simulation environments (race vehicles, race tracks) that enable virtual testing of autonomous racecars.  
+3. Develop new algorithms for the Autoware.Auto software that operate an autonomous vehicle at at high speeds in racetrack environments. This includes the following:  
    * Object detections for speeds up to 300 km/h
    * Visual localization methods for localizing the vehicle on racetracks with little landmarks for speeds up to 300 km/h
    * Multi Vehicle path planning
-4. Develop new algorithms for the Autoware.Auto software that operate an autonomous vehicle at the limits of handling at high speeds in adversarial scenarios. This includes the following:
+4. Develop new algorithms for the Autoware.Auto software that operate an autonomous vehicle at the limits of handling at high speeds in adversarial scenarios. This includes the following:  
    * Raceline generation (Minimum curvature, minimum time)
    * Behavior planner that reacts to race rules
    * High dynamic path planner for overtaking maneuvers hat high speeds and high accelerations
    * Multi vehicle Interaction and aggressive driving
    * Balancing safety and performance
 
-5. Evaluate Autoware.Auto on high performance autonomous vehicles that operate on the limits of the vehicle dynamics at high speeds in adversarial scenarios.
-6. Create new small-scale hardware platforms (1:10 scale) that enable testing of Autoware.Auto and its functionalities faster than on classical passenger cars.
-7. Create University training programs that will teach ROS2 and Autoware.Auto in the context of autonomous racing. These programms are open source and will provided on the openEDX platfomr [F1TENTH Courses](https://courses.f1tenth.org/dashboard).
+5. Evaluate Autoware.Auto on high performance autonomous vehicles that operate on the limits of the vehicle dynamics at high speeds in adversarial scenarios.  
+6. Create new small-scale hardware platforms (1:10 scale) that enable testing of Autoware.Auto and its functionalities faster than on classical passenger cars.  
+7. Create University training programs that will teach ROS2 and Autoware.Auto in the context of autonomous racing. These programms are open source and will provided on the openEDX platfomr [F1TENTH Courses](https://courses.f1tenth.org/dashboard).  
 8. Provide support for international hackathons and racing events where small-scale vehicles race against each other.
 
 
