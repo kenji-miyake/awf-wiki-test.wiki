@@ -39,7 +39,7 @@ For more information and current works-in-progress, see Discussion tasks on Gitl
 * [Metrics discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1196)
 * [Scenario formats discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1199)
 
-# Results:
+# Results and Achievements:
 
 * [Use cases definitions](https://docs.google.com/spreadsheets/d/1aXBVfG2ZS0ZpdrXneD9oKcIVJPP_2C3MuwQoo0uIPTU/edit#gid=114147103)
 * [Scenarios](https://gitlab.com/autowarefoundation/operational-design-domains/-/tree/master/cargo_delivery/scenarios)
