@@ -2,13 +2,13 @@ The Simulation Working Group was established to lead the development of referenc
 
 # Working group leaders
 
-- Wojciech Jaworski (Robotec.AI)
-- Joseph Fernando (ARM)
+- Christian John (Tier.V)
+- Johannes Betz (University of Pennsylvania)
 
 
 # Working group goals
 
-The goals of the Simulation Working Group are:
+The goals of the Racing Working Group are:
 
 1. Define the reference architecture for E2E simulation pipelines spanning scenario generation,
 simulation and safety assessment
@@ -43,5 +43,4 @@ Defined list of scenarios for CargoODD:
 
 # How to participate
 
-The Simulation Working Group announces its meetings on the [ROS Discourse in the Autoware category](https://discourse.ros.org/c/autoware).
-Keep an eye on that category for the next meeting announcement, then simply join the meeting to participate.
+The Racing Working Group is meeting every Thursday virtually where you can join via Zoom. Have a look in the [Autoware Calender](https://calendar.google.com/calendar/u/0/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30@group.calendar.google.com&ctz=Asia/Tokyo) to get the times of the meeting.
