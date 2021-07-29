@@ -74,3 +74,6 @@ We need to understand the scope of what is needed to document Autoware as a comp
 
 ## AOB (5 minutes)
 
+---
+
+[OpenADKit_wk30.pdf](uploads/7cdc73b1aa69320a3da9f0d7a4b51ac9/OpenADKit_wk30.pdf)
