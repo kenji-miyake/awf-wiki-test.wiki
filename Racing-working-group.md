@@ -45,7 +45,7 @@ For more information and current works-in-progress, see Discussion tasks on Gitl
 
 # Meeting minutes
 
-* [2021/05/26](SimWG-minutes-20210526)
+* [2021/07/29](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/RacingWG-minutes-20210729)
 
 # How to participate
 
