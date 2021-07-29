@@ -34,15 +34,12 @@ The Simulation Working Group is currently working on design of overall architect
 
 For more information and current works-in-progress, see Discussion tasks on Gitlab:
 
-* [Architecture discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1194)
-* [Scenario runner discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1195)
-* [Metrics discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1196)
-* [Scenario formats discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1199)
-
 # Results and Achievements:
 
-* [Use cases definitions](https://docs.google.com/spreadsheets/d/1aXBVfG2ZS0ZpdrXneD9oKcIVJPP_2C3MuwQoo0uIPTU/edit#gid=114147103)
-* [Scenarios](https://gitlab.com/autowarefoundation/operational-design-domains/-/tree/master/cargo_delivery/scenarios)
+* [F1TENTH vehicle as Standard Platform](https://f1tenth.org/build.html): We provide the bill of Material and an in depth build manual to set up a small-scale autonomous racing vehicle. This vehicle is the standard testing platform for Autoware.Auto, is allowed to race in racing events and is the baseline for further developments.
+
+* [Creating of Racing ODDs](https://drive.google.com/file/d/1ksGOQ9U5y19nQmZ5Vx73CHHhgTwFX2fq/view?usp=sharing) : This file includes a high level definition of what we need to take care about when it comes to autonomous racing with Autoware.Auto. We define the possible physical infrastructures, operation limits, possible objects to detect etc. This is compliant to other Autoware.Auto ODDs and creates a machine readable file for the automatic generation of test scenarios. 
+
 
 # Meeting minutes
 
