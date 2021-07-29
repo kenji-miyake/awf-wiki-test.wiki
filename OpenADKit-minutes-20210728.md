@@ -14,6 +14,8 @@
 
 ---
 
+[Slides for meeting](uploads/7cdc73b1aa69320a3da9f0d7a4b51ac9/OpenADKit_wk30.pdf)
+
 # Minutes
 
 ## Nomination of co-chair
@@ -58,7 +60,8 @@ Skipped the scope because of time - will discuss later
 
 ## Open AD Kit Specifications/Documentation template (10 minutes, CJ/Matt)
 
-Takeuchi introduces Tier4's ideas on Documentation.  Slides to be shared.
+Takeuchi introduces Tier4's ideas on Documentation.  [Slides](uploads/d707d3fc98b16ec886e754fee95f1fd2/210729_referencedesign.pdf)
+![image](uploads/0225d8b6d2d397dd7ab7120770a994fd/image.png)
 
 We need to define requirements for module though API's to the Autoware platform.  They have an example of the Vehicle integration (link to confluence page).
 
