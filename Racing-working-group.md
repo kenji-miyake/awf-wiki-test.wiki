@@ -1,4 +1,4 @@
-The Simulation Working Group was established to lead the development of reference, integrated E2E simulation pipelines to be used in the advancement of Autoware.Auto
+The Racing Working Group was established to lead the development of the integration of Autoware.Auto to autonomous racing environments. This working group is open to anyone that is related to autonomous racing and provides knowledge in this field, including those who are not members of the Autoware Foundation.
 
 # Working group leaders
 
