@@ -9,6 +9,8 @@ The Simulation Working Group was established to lead the development of referenc
 # Working group goals
 
 The goals of the Racing Working Group are:
+1. 
+  - 
 
 1. Bring the Autoware.Auto autonomous driving software stack to autonomous race vehicles like the  [F1TENTH racecar](https://f1tenth.org/) or the [Indy Autonomous Challenge racecar](https://www.indyautonomouschallenge.com/).
 2. Create Simulation environments (race vehicles, race tracks) that enable virtual testing of autonomous racecars.
