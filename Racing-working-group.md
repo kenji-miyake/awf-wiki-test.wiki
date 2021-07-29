@@ -23,7 +23,7 @@ The goals of the Racing Working Group are:
    * Balancing safety and performance
 
 5. Evaluate Autoware.Auto on high performance autonomous vehicles that operate on the limits of the vehicle dynamics at high speeds in adversarial scenarios.
-6. Create new small-scale hardware platforms (1:10 scale) that enable testing of Autoware.Auto and its functionalitites faster than on classical passenger cars.
+6. Create new small-scale hardware platforms (1:10 scale) that enable testing of Autoware.Auto and its functionalities faster than on classical passenger cars.
 7. Create University training programs that will teach ROS2 and Autoware.Auto in the context of autonomous racing. These programms are open source and will provided on the openEDX platfomr [F1TENTH Courses](https://courses.f1tenth.org/dashboard).
 8. Provide support for international hackathons and racing events where small-scale vehicles race against each other.
 
@@ -39,7 +39,7 @@ For more information and current works-in-progress, see Discussion tasks on Gitl
 * [Metrics discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1196)
 * [Scenario formats discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1199)
 
-Defined list of scenarios for CargoODD:
+# Results:
 
 * [Use cases definitions](https://docs.google.com/spreadsheets/d/1aXBVfG2ZS0ZpdrXneD9oKcIVJPP_2C3MuwQoo0uIPTU/edit#gid=114147103)
 * [Scenarios](https://gitlab.com/autowarefoundation/operational-design-domains/-/tree/master/cargo_delivery/scenarios)
