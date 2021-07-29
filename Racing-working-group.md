@@ -46,6 +46,10 @@ For more information and current works-in-progress, see Discussion tasks on Gitl
 
 * [2021/07/29](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/RacingWG-minutes-20210729)
 
+# Preliminary Remarks
+
+The topic of autonomous racing is quite young and a special sub culture in the field of autonomous driving. Nonetheless there was quite some research and development done in this field so basic knowledge about the difficulties and the possibilities in these field are available. If you want to get in touch with the field of autonomous racing (or classical racing) we can recommend you the following articles/books:
+
 # How to participate
 
 The Racing Working Group is meeting every Thursday virtually where you can join via Zoom. Have a look in the [Autoware Calender](https://calendar.google.com/calendar/u/0/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30@group.calendar.google.com&ctz=Asia/Tokyo) to get the times of the meeting.
