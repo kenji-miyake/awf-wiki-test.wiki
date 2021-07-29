@@ -2,53 +2,50 @@ The Simulation Working Group was established to lead the development of referenc
 
 # Working group leaders
 
-- Christian John (Tier.V)
-- Johannes Betz (University of Pennsylvania)
-
+* Christian John (Tier.V)
+* Johannes Betz (University of Pennsylvania)
 
 # Working group goals
 
 The goals of the Racing Working Group are:
-1. 
-  - 
 
-1. Bring the Autoware.Auto autonomous driving software stack to autonomous race vehicles like the  [F1TENTH racecar](https://f1tenth.org/) or the [Indy Autonomous Challenge racecar](https://www.indyautonomouschallenge.com/).
+1. Bring the Autoware.Auto autonomous driving software stack to autonomous race vehicles like the [F1TENTH racecar](https://f1tenth.org/) or the [Indy Autonomous Challenge racecar](https://www.indyautonomouschallenge.com/).
 2. Create Simulation environments (race vehicles, race tracks) that enable virtual testing of autonomous racecars.
-4. Develop new algorithms for the Autoware.Auto software that operate an autonomous vehicle at at high speeds in racetrack environments. This includes the following:
-  - Object detections for speeds up to 300 km/h
-  - Visual localization methods for localizing the vehicle on racetracks with little landmarks
-  - 
+3. Develop new algorithms for the Autoware.Auto software that operate an autonomous vehicle at at high speeds in racetrack environments. This includes the following:
+   * Object detections for speeds up to 300 km/h
+   * Visual localization methods for localizing the vehicle on racetracks with little landmarks
+   * 
 
-4. Develop new algorithms for the Autoware.Auto software that operate an autonomous vehicle at the limits of handling at high speeds in adversarial scenarios. This includes the following:
-  - Raceline generation (Minimum curvature, minimum time)
-  - Behavior planner that reacts to race rules
-  - High dynamic path planner for overtaking maneuvers hat high speeds
-  - Multi vehicle Interaction 
-  - Balancing safety and performance
 
-4. Evaluate Autoware.Auto on high performance autonomous vehicles that operate on the limits of the vehicle dynamics at high speeds in adversarial scenarios.
+1. Develop new algorithms for the Autoware.Auto software that operate an autonomous vehicle at the limits of handling at high speeds in adversarial scenarios. This includes the following:
 
+* Raceline generation (Minimum curvature, minimum time)
+* Behavior planner that reacts to race rules
+* High dynamic path planner for overtaking maneuvers hat high speeds
+* Multi vehicle Interaction
+* Balancing safety and performance
+
+1. Evaluate Autoware.Auto on high performance autonomous vehicles that operate on the limits of the vehicle dynamics at high speeds in adversarial scenarios.
 
 # Current activities
 
-The Simulation Working Group is currently working on design of overall architecture of Simulation Pipeline and selection and design of components of the system. The group will closely cooperate with ODD group in terms of defining requirements/testcases/metrics/ etc. for specific ODD created in Autoware Foundation. 
+The Simulation Working Group is currently working on design of overall architecture of Simulation Pipeline and selection and design of components of the system. The group will closely cooperate with ODD group in terms of defining requirements/testcases/metrics/ etc. for specific ODD created in Autoware Foundation.
 
 For more information and current works-in-progress, see Discussion tasks on Gitlab:
 
-- [Architecture discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1194)
-- [Scenario runner discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1195)
-- [Metrics discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1196)
-- [Scenario formats discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1199)
+* [Architecture discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1194)
+* [Scenario runner discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1195)
+* [Metrics discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1196)
+* [Scenario formats discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1199)
 
 Defined list of scenarios for CargoODD:
 
-- [Use cases definitions](https://docs.google.com/spreadsheets/d/1aXBVfG2ZS0ZpdrXneD9oKcIVJPP_2C3MuwQoo0uIPTU/edit#gid=114147103)
-- [Scenarios](https://gitlab.com/autowarefoundation/operational-design-domains/-/tree/master/cargo_delivery/scenarios)
+* [Use cases definitions](https://docs.google.com/spreadsheets/d/1aXBVfG2ZS0ZpdrXneD9oKcIVJPP_2C3MuwQoo0uIPTU/edit#gid=114147103)
+* [Scenarios](https://gitlab.com/autowarefoundation/operational-design-domains/-/tree/master/cargo_delivery/scenarios)
 
 # Meeting minutes
 
-- [2021/05/26](SimWG-minutes-20210526)
-
+* [2021/05/26](SimWG-minutes-20210526)
 
 # How to participate
 
