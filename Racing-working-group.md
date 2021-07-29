@@ -21,7 +21,12 @@ The goals of the Racing Working Group are:
    * High dynamic path planner for overtaking maneuvers hat high speeds and high accelerations
    * Multi vehicle Interaction and aggressive driving
    * Balancing safety and performance
-5.Evaluate Autoware.Auto on high performance autonomous vehicles that operate on the limits of the vehicle dynamics at high speeds in adversarial scenarios.
+
+5. Evaluate Autoware.Auto on high performance autonomous vehicles that operate on the limits of the vehicle dynamics at high speeds in adversarial scenarios.
+6. Create new small-scale hardware platforms (1:10 scale) that enable testing of Autoware.Auto and its functionalitites faster than on classical passenger cars.
+7. Create University training programs that will teach ROS2 and Autoware.Auto in the context of autonomous racing. These programms are open source and will provided on the openEDX platfomr [F1TENTH Courses](https://courses.f1tenth.org/dashboard).
+8. Provide support for international hackathons and racing events where small-scale vehicles race against each other.
+
 
 # Current activities
 
