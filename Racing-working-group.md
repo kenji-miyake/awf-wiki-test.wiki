@@ -10,14 +10,12 @@ The Simulation Working Group was established to lead the development of referenc
 
 The goals of the Racing Working Group are:
 
-1. Define the reference architecture for E2E simulation pipelines spanning scenario generation,
-simulation and safety assessment
-1. Define open interfaces between various tools (e.g scenario generation and simulation) and solutions (e.g. map assets) for integration into E2E pipeline
-1. Develop, document and apply reference E2E pipeline implementations to Autoware.Auto CI/CD
-1. Define minimum performance metrics of tools and solutions to achieve required simulation accuracy
-1. Application of safety metrics to continuously assess and improve AD safety
-1. Application and optimization of E2E pipeline tools and solutions to efficiently utilize compute resources
-1. Enable tracking and reporting of simulation results
+1. Bring the Autoware.Auto autonomous driving software stack to autonomous race vehicles like the  [F1TENTH racecar](https://f1tenth.org/) or the [Indy Autonomous Challenge racecar](https://www.indyautonomouschallenge.com/).
+2. Create Simulation environments (race vehicles, race tracks) that enable virtual testing of autonomous racecars.
+3. Develop new algorithms for the Autoware.Auto software that operate an autonomous vehicle at the limits of handling at high speeds in adversarial scenarios.
+- Dynamic Path Planning for overtaking maneuvers at high speeds
+- Evaluating safety and performance
+4. Evaluate Autoware.Auto on high performance autonomous vehicles that operate on the limits of the vehicle dynamics at high speeds in adversarial scenarios.
 
 
 # Current activities
