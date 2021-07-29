@@ -33,7 +33,7 @@ The goals of the Racing Working Group are:
 * Hardware: The Racing Working Group is currently working on the development of a cheaper version of the 1:10 scale vehicles. This includes the integration and testing of cheaper hardware on a new 1:10 scale platform.
 * Autoware Hackathon: 
 
-For more information and current works-in-progress, see Discussion tasks on Gitlab:
+For more information and current works-in-progress, see the milestones and corresponding Issues on [Gitlab](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/milestones).
 
 # Results and Achievements:
 
