@@ -13,17 +13,17 @@ The goals of the Racing Working Group are:
 2. Create Simulation environments (race vehicles, race tracks) that enable virtual testing of autonomous racecars.  
 3. Develop new algorithms for the Autoware.Auto software that operate an autonomous vehicle at at high speeds in racetrack environments. This includes the following:
     * Object detections for speeds up to 300 km/h
-    * Visual localization methods for localizing the vehicle on racetracks with little landmarks for speeds up to 300 km/h
+    * Visual localization methods for localize the vehicle on racetracks with little landmarks for speeds up to 300 km/h
     * Multi Vehicle path planning
 4. Develop new algorithms for the Autoware.Auto software that operate an autonomous vehicle at the limits of handling at high speeds in adversarial scenarios. This includes the following:
     * Raceline generation (Minimum curvature, minimum time)
     * Behavior planner that reacts to race rules
-    * High dynamic path planner for overtaking maneuvers hat high speeds and high accelerations
+    * High dynamic path planner for overtaking manoeuvres hat high speeds and high accelerations
     * Multi vehicle Interaction and aggressive driving
     * Balancing safety and performance
 5. Evaluate Autoware.Auto on high performance autonomous vehicles that operate on the limits of the vehicle dynamics at high speeds in adversarial scenarios.  
 6. Create new small-scale hardware platforms (1:10 scale) that enable testing of Autoware.Auto and its functionalities faster than on classical passenger cars.  
-7. Create University training programs that will teach ROS2 and Autoware.Auto in the context of autonomous racing. These programms are open source and will provided on the openEDX platfomr [F1TENTH Courses](https://courses.f1tenth.org/dashboard).  
+7. Create University training programs that will teach ROS2 and Autoware.Auto in the context of autonomous racing. These programs are open source and will provided on the openEDX platform [F1TENTH Courses](https://courses.f1tenth.org/dashboard).  
 8. Provide support for international hackathons and racing events where small-scale vehicles race against each other.
 
 
@@ -37,9 +37,9 @@ For more information and current works-in-progress, see Discussion tasks on Gitl
 
 # Results and Achievements:
 
-* [F1TENTH vehicle as Standard Platform](https://f1tenth.org/build.html): We provide the bill of Material and an in depth build manual (slides, videos) to set up a small-scale autonomous racing vehicle. This vehicle is the standard testing platform for Autoware.Auto, is allowed to race in racing events and is the baseline for further developments.
+* [F1TENTH vehicle as Standard Platform](https://f1tenth.org/build.html): We provide the Bill of Material and an in-depth build manual (slides, videos) to set up a small-scale autonomous racing vehicle. This vehicle is the standard testing platform for Autoware.Auto, is allowed to race in racing events and is the baseline for further developments.
 
-* [Racing ODD Definition](https://drive.google.com/file/d/1ksGOQ9U5y19nQmZ5Vx73CHHhgTwFX2fq/view?usp=sharing) : This file includes a high level definition of what we need to take care about when it comes to autonomous racing with Autoware.Auto. We define the possible physical infrastructures, operation limits, possible objects to detect etc. This is compliant to other Autoware.Auto ODDs and creates a machine readable file for the automatic generation of test scenarios. 
+* [Racing ODD Definition](https://drive.google.com/file/d/1ksGOQ9U5y19nQmZ5Vx73CHHhgTwFX2fq/view?usp=sharing): This file includes a high level definition of what we need to take care about when it comes to autonomous racing with Autoware.Auto. We define the possible physical infrastructures, operation limits, possible objects to detect etc. This is compliant to other Autoware.Auto ODDs and creates a machine readable file for the automatic generation of test scenarios. 
 
 * [Racing in SVL Simulator](https://drive.google.com/file/d/1ksGOQ9U5y19nQmZ5Vx73CHHhgTwFX2fq/view?usp=sharing): The SVL simulator enables the simulation of racing vehicles (F1TENTH, IAC racecar) as well es different racetrack environments (Indianapolis Motor Speedway, Indianapolis Motor Speedway 1:10 scale, DiY Robocar Circuit Launch)
 
