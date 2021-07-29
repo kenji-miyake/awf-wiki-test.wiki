@@ -29,7 +29,9 @@ The goals of the Racing Working Group are:
 
 # Current activities
 
-The Simulation Working Group is currently working on design of overall architecture of Simulation Pipeline and selection and design of components of the system. The group will closely cooperate with ODD group in terms of defining requirements/testcases/metrics/ etc. for specific ODD created in Autoware Foundation.
+* Software: The Racing Working Group is currently working on the development of the Autoware.Auto integration on the F1TENTH vehicle. This includes the development of all relevant ROS2 drivers for the F1TENTH vehicle, the development of the Autoware.Auto Interface for F1TENTh and the testing of Autoware.Auto on the vehicle. 
+* Hardware: The Racing Working Group is currently working on the development of a cheaper version of the 1:10 scale vehicles. This includes the integration and testing of cheaper hardware on a new 1:10 scale platform.
+* Autoware Hackathon: 
 
 For more information and current works-in-progress, see Discussion tasks on Gitlab:
 
