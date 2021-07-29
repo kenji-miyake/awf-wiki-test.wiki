@@ -1,3 +1,5 @@
+__DRAFT__
+
 # Scope
 
 - Deliver a quick starter reference kit for cloud native autonomous development comprising of hardware, system software, communication middleware, Autoware and cloud connectivity
