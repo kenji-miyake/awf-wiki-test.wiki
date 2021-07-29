@@ -9,7 +9,7 @@ The Racing Working Group was established to lead the development of the integrat
 
 The goals of the Racing Working Group are:
 
-1. Bring the Autoware.Auto autonomous driving software stack to autonomous race vehicles like the [F1TENTH racecar](https://f1tenth.org/) or the [Indy Autonomous Challenge racecar](https://www.indyautonomouschallenge.com/).  
+1. Bring the Autoware.Auto autonomous driving software stack to autonomous race vehicles like the [F1TENTH racecar](https://f1tenth.org/) or the [Indy Autonomous Challenge (IAC) racecar](https://www.indyautonomouschallenge.com/).  
 2. Create Simulation environments (race vehicles, race tracks) that enable virtual testing of autonomous racecars.  
 3. Develop new algorithms for the Autoware.Auto software that operate an autonomous vehicle at at high speeds in racetrack environments. This includes the following:  
    * Object detections for speeds up to 300 km/h
@@ -39,6 +39,8 @@ For more information and current works-in-progress, see Discussion tasks on Gitl
 * [F1TENTH vehicle as Standard Platform](https://f1tenth.org/build.html): We provide the bill of Material and an in depth build manual to set up a small-scale autonomous racing vehicle. This vehicle is the standard testing platform for Autoware.Auto, is allowed to race in racing events and is the baseline for further developments.
 
 * [Creating of Racing ODDs](https://drive.google.com/file/d/1ksGOQ9U5y19nQmZ5Vx73CHHhgTwFX2fq/view?usp=sharing) : This file includes a high level definition of what we need to take care about when it comes to autonomous racing with Autoware.Auto. We define the possible physical infrastructures, operation limits, possible objects to detect etc. This is compliant to other Autoware.Auto ODDs and creates a machine readable file for the automatic generation of test scenarios. 
+
+* [Racing in SVL Simulator](https://drive.google.com/file/d/1ksGOQ9U5y19nQmZ5Vx73CHHhgTwFX2fq/view?usp=sharing): The SVL simulator enables the simulation of racing vehicles (F1TENTH, IAC racecar) as well es different racetrack environments (Indianapolis Motor Speedway, Indianapolis Motor Speedway 1:10 scale, DiY Robocar Circuit Launch)
 
 
 # Meeting minutes
