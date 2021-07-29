@@ -21,7 +21,7 @@ The goals of the Racing Working Group are:
    * High dynamic path planner for overtaking maneuvers hat high speeds and high accelerations
    * Multi vehicle Interaction and aggressive driving
    * Balancing safety and performance
-   * Evaluate Autoware.Auto on high performance autonomous vehicles that operate on the limits of the vehicle dynamics at high speeds in adversarial scenarios.
+5.Evaluate Autoware.Auto on high performance autonomous vehicles that operate on the limits of the vehicle dynamics at high speeds in adversarial scenarios.
 
 # Current activities
 
