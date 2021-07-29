@@ -13,16 +13,15 @@ The goals of the Racing Working Group are:
 2. Create Simulation environments (race vehicles, race tracks) that enable virtual testing of autonomous racecars.
 3. Develop new algorithms for the Autoware.Auto software that operate an autonomous vehicle at at high speeds in racetrack environments. This includes the following:
    * Object detections for speeds up to 300 km/h
-   * Visual localization methods for localizing the vehicle on racetracks with little landmarks
-   * 
-
+   * Visual localization methods for localizing the vehicle on racetracks with little landmarks for speeds up to 300 km/h
+   * Multi Vehicle path planning
 
 1. Develop new algorithms for the Autoware.Auto software that operate an autonomous vehicle at the limits of handling at high speeds in adversarial scenarios. This includes the following:
 
 * Raceline generation (Minimum curvature, minimum time)
 * Behavior planner that reacts to race rules
-* High dynamic path planner for overtaking maneuvers hat high speeds
-* Multi vehicle Interaction
+* High dynamic path planner for overtaking maneuvers hat high speeds and high accelerations
+* Multi vehicle Interaction and aggressive driving
 * Balancing safety and performance
 
 1. Evaluate Autoware.Auto on high performance autonomous vehicles that operate on the limits of the vehicle dynamics at high speeds in adversarial scenarios.
