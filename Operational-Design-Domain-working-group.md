@@ -42,7 +42,11 @@
 # Meeting minutes
 
 - (The dates are in Japanese Standard Time.)
-- 2021/06/29
+- [2021/08/03](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/149)
+- [2021/07/27](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/148)
+- [2021/07/20](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/145)
+- [2021/07/13](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/143)
+- [2021/06/29](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/140)
 - [2021/06/22](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/139)
 - [2021/06/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/136)
 - [2021/06/08](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/133)
@@ -103,7 +107,7 @@ The Operational Design Domain working group meets weekly.
 
 To receive calendar invites to the working group's meetings, join the Operational Design Domain working group's [meeting invite group](https://groups.google.com/a/autoware.org/d/forum/operational-design-domain-working-group-meeting-invitations). Being a member of this group will ensure you receive calendar invites for all working group meetings. However you do not need to be a member of this group to participate in meetings or working group activities.
 
-You can also look at the [Autoware Foundation's events calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo) for when the upcoming meetings will be held. If you use Google Calendar, you can subscribe to this calendar directly to have it displayed alongside your own calendar events. To do this, click the "+ Google Calendar" link in the bottom right corner of that site. Note that this will not add the events to your own calendar, meaning you may not receive notifications about meetings starting soon. For those not using Google Calendar, you can add the calendar to your own by downloading it as an ICS file and importing that into your calendar software.
+You can also look at the [Autoware Foundation's events calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com) for when the upcoming meetings will be held. If you use Google Calendar, you can subscribe to this calendar directly to have it displayed alongside your own calendar events. To do this, click the "+ Google Calendar" link in the bottom right corner of that site. Note that this will not add the events to your own calendar, meaning you may not receive notifications about meetings starting soon. For those not using Google Calendar, you can add the calendar to your own by downloading it as an ICS file and importing that into your calendar software.
 
 The Operational Design Domain working group may announce meetings on the [ROS Discourse in the Autoware category](https://discourse.ros.org/t/autoware-odd-working-group-call-for-participation/14986). Keep an eye on that category for meeting announcements, then simply join the meeting to participate.
 
