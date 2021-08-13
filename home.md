@@ -43,7 +43,7 @@ All types of contributors are equally valuable to our open source projects and w
 
 # Autoware Foundation events calendar
 
-The [Autoware Foundation events calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo) provides a schedule of upcoming events hosted by the Autoware Foundation.
+The [Autoware Foundation events calendar](https://www.autoware.org/meeting-calendar) provides a schedule of upcoming events hosted by the Autoware Foundation.
 
 The calendar is [also available in iCal format for import into most calendar tools](https://calendar.google.com/calendar/ical/autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com/public/basic.ics).
 
