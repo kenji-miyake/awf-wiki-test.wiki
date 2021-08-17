@@ -1,5 +1,7 @@
 ## Architecture
 
+![architecture_AWF_sim](uploads/935a405f4ab66d6ebcfddb780323e99e/architecture_AWF_sim.png)
+
 ## Scenario Runners
 
 | Tool name | Supported scenario formats | Communication interfaces | ----- |
