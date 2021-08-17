@@ -31,6 +31,9 @@ For more information and current works-in-progress, see Discussion tasks on Gitl
 - [Metrics discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1196)
 - [Scenario formats discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1199)
 
+Wiki page with review of available solutions/tools:
+- [Simulation tools review](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/Simulation-tools-review)
+
 Defined list of scenarios for CargoODD:
 
 - [Use cases definitions](https://docs.google.com/spreadsheets/d/1aXBVfG2ZS0ZpdrXneD9oKcIVJPP_2C3MuwQoo0uIPTU/edit#gid=114147103)
