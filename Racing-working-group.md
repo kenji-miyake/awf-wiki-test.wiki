@@ -43,6 +43,8 @@ For more information and current works-in-progress, see the milestones and corre
 
 * [Racing in SVL Simulator](https://drive.google.com/file/d/1ksGOQ9U5y19nQmZ5Vx73CHHhgTwFX2fq/view?usp=sharing): The SVL simulator enables the simulation of racing vehicles (F1TENTH, IAC racecar) as well es different racetrack environments (Indianapolis Motor Speedway, Indianapolis Motor Speedway 1:10 scale, DiY Robocar Circuit Launch)
 
+* [WORK IN PROGRESS: Autoware.Auto for F1TENTH](https://gitlab.com/f1tenth-official/AutowareAuto/-/tree/f1tenth_dev): This is the development repository for Autoware.Auto on F1TENTH that includes all necessary files. This repository is under heavy development and currently in the Status "Work in Progress".
+
 
 # Meeting minutes
 
