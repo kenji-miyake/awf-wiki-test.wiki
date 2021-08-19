@@ -17,37 +17,19 @@
 
 ### Hackathon Status
 
-* VESC Driver (Jack) 
-  * Review merge request tomorrow from Haoru
-* Vehicle Interface (Johannes/Josh)
-  * Mostly completed by Jacob
-  * Josh to finish up before hackathon
-* Outline of what needs to be done to load Autoware onto F1TENTH HW (Josh)
-* Event Announcement (Larry/Josh)
-  * Post on ROS Discourse
-  * Separate signups for meetup, hackathon, and DIY Robocars events
-* Keynote Presentation (CJ/Johannes)
-  * Status of updated CL track simulation (Steve)
-    * Updated track and re-annotated so NPC behaviour is more consistent
-    * How to host/run simulated races?
-  * IAC Update (video of track testing?)
-    * What exactly is being used from Autoware in the current autonomous lap testing
-    * Jack to show SVL+IMS demo video from Marius?
-
-* Logistics Update (Jack)
-  * Request for live streaming of meetup/hackathon
-  * Jack will bring setup to livestream and record sessions
-  * Larry to confirm with Alex availability of projector/screen for the meetup
-
-
-### ROSCon
-
-* Still working on getting space to setup track for F1TENTH demo
-* Will have access to at least 3 students to attend (Larry working on covering expenses)
-* Confirm plans within the next 2 weeks
-* Steve to confirm LG participation and interest in Autoware Alley
-* TBD whether Cat will provide space sufficient for F1TENTH track
-* Revisit plan week after hackathon in Racing WG meeting
-
-
-### IAC Update
+* Hackathon report out and Autoware.Auto next steps (Josh)
+    * Custom docker and instructions on Gitlab
+    * Need to get official AWF Autoware.Auto build to create the image
+    * Need to create task list to complete VESC/Vehicle Interface
+        * Transport drivers need to be updated to be compatible with merge request to upstream Autoware.Auto
+        * Add VESC driver to the upstream Autoware.Auto
+        * Merge request already for integration of VESC Interface into Autoware.Auto, and this needs a lot of work (documentation clean up, functionality, etc. -- Josh will add comments for required changes)
+        * Need to merge f1tenth_base_description folder
+        * Need to address issue with Lidar in order to run on CL (mounted to high and doesn’t detect barriers accurately)
+        * Need to develop working localization algorithm (NDT matching probably not fast enough, need alternative based on camera or lidar)
+        * All the changes are in f1tenth_dev_jetson_test branch
+        * Build_jetson.ch on an arm64 machine (required) to create docker
+        * adrec_jetson file to load with f1tenth devices (e.g. lidar, joystick control)
+* How to move forward with a committed Plan/Milestones (Open Discussion)
+    * ROSCon F1TENTH Demo in Autoware Alley (Larry/CJ follow-up with Jack)
+    * UCSD Winter Semester Program Launch
