@@ -10,7 +10,7 @@ The Open AD Kit working group will ...
 The goals of the Open AD Kit working group are
 
 - Draft [Vision and Mission](open ad kit/Vision-and-Mission-statement)
-- Draft [Scope](Open-AD-Kit-Scope)
+- Draft [Scope](open ad kit/Scope)
 
 # Current activities
 
