@@ -18,8 +18,9 @@ TBD
 
 # Meeting minutes
 
-- [2021/07/28](open ad kit/minutes/20210728)
-- [2021/07/14](open ad kit/minutes/20210714)
+- [2021/08/24](./minutes/20210824)
+- [2021/07/28](./minutes/20210728)
+- [2021/07/14](./minutes/20210714)
 - [2021/07/01](./minutes/20210701)
 
 # How to participate
