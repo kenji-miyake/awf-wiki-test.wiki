@@ -2,7 +2,8 @@ __DRAFT__
 
 # Vision
 
-Accelerate software defined vehicle trend by adopting and extending cloud native technology whilst creating a one stop shop of functional autonomous drive modules for use in research, ecosystem enablement and commercial solutions
+Accelerate software defined vehicle trend by adopting and extending cloud native technology whilst creating a one stop shop of secure autonomous drive modules that can be used across commercial, ecosystem and research applications.
 
 # Mission
-Deliver a cloud-native derived workflow which delivers containerised components for autonomous solutions adopting modern software defined methodologies which provide a starter kit to enable the ecosystem to bootstrap adopting cloud native design paradigms for developing automotive applications in cloud and deploying to the automotive edge
+
+Deliver a cloud-native workflow which delivers containerised components for autonomous solutions utilising modern software defined methodologies.  Open AD Kit will provide a starter kit to enable the ecosystem to bootstrap adoption of cloud native paradigms for developing secure, safe, composable and updateable automotive applications in the cloud which are then deployable to the automotive edge.
