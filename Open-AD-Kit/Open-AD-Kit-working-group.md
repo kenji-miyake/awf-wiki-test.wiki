@@ -20,7 +20,7 @@ TBD
 
 - [2021/07/28](open ad kit/minutes/20210728)
 - [2021/07/14](open ad kit/minutes/20210714)
-- [2021/07/01](minutes/20210701)
+- [2021/07/01](./minutes/20210701)
 
 # How to participate
 
