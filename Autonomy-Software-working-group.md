@@ -31,6 +31,8 @@ The Autonomy Software working group drives development of Autoware.Auto to achie
 
 # Meeting minutes
 
+For further meeting minutes, please look at the [issues with the `aswg_meeting` label](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues?scope=all&state=all&label_name[]=aswg_meeting).
+
 - [2020/01/14](ASWG-minutes-20200114)
 - [2020/01/07](ASWG-minutes-20200107)
 - [2019/12/17](ASWG-minutes-20191217)
