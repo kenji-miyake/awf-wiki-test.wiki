@@ -42,6 +42,9 @@
 # Meeting minutes
 
 - (The dates are in Japanese Standard Time.)
+- [2021/09/07](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/159)
+- [2021/08/31](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/157)
+- [2021/08/24](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/155)
 - [2021/08/17](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/153)
 - [2021/08/10](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/151)
 - [2021/08/03](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/149)
