@@ -7,7 +7,7 @@
 | Tool name | Supported scenario formats | Communication interfaces | ----- |
 | ------ | ------ | ----- | ----- |
 | TierIV scenario_simulator_v2 | ------ | ----- | ----- |
-| ------ | ------ | ----- | ----- |
+| PolyVerif | SCENIC, Python | ----- | ----- |
 
 ## Simulators
 
