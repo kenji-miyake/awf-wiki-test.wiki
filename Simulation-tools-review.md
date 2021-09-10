@@ -11,12 +11,23 @@
 
 ## Simulators
 
-| Tool name | Supported sensors |  ----- |
-| ------ | ------ | ----- |
-| TierIV Traffic Simulator | ------ | ----- |
-| SVL | ------ | ----- |
-| CARLA | ------ | ----- |
-| ------ | ------ | ----- |
+### General :
+
+| Tool name | Description |  Link | ROS2 Support | Multiple Ego-vehicles |
+| ------ | ------ | ----- | ----- | ----- |
+| TierIV Traffic Simulator | ------ | ----- | ----- | ----- |
+| SVL | ------ | ----- | ----- | ----- |
+| CARLA | ------ | ----- | ----- | ----- |
+| RoSi | ------ | ----- | ----- | ----- |
+
+### Sensors : 
+
+| Tool name | LIDAR |  GNSS | Camera | RADAR | IMU | CAN | 
+| ------ | ------ | ----- | ------ | ------ | ----- | ----- |
+| TierIV Traffic Simulator | ------ | ----- | ------ | ------ | ----- | ----- |
+| SVL | ------ | ----- | ------ | ------ | ----- | ----- |
+| CARLA | ------ | ----- | ------ | ------ | ----- | ----- |
+| RoSi | ------ | ----- | ------ | ------ | ----- | ----- |
 
 ## Scenario formats
 
