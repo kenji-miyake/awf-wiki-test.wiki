@@ -15,10 +15,10 @@
 
 | Tool name | Description |  Link | ROS2 Support | Multiple Ego-vehicles |
 | ------ | ------ | ----- | ----- | ----- |
-| TierIV Traffic Simulator | ------ | ----- | ----- | ----- |
-| SVL | ------ | ----- | ----- | ----- |
-| CARLA | ------ | ----- | ----- | ----- |
-| RoSi | ------ | ----- | ----- | ----- |
+| TierIV Traffic Simulator | - | - | X | - |
+| SVL | - | - | X | - |
+| CARLA | - | - | - | - |
+| RoSi | - | - | X | X |
 
 ### Sensors : 
 
