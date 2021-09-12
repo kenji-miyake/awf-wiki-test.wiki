@@ -22,12 +22,12 @@
 
 ### Sensors : 
 
-| Tool name | LIDAR |  GNSS | Camera | RADAR | IMU | CAN | 
-| ------ | ------ | ----- | ------ | ------ | ----- | ----- |
+| Tool name | LIDAR (360) | LIDAR (Solid state) |  GNSS | Camera | RADAR | IMU | CAN | 
+| ------ | ------ | ----- | ------ | ------ | ----- | ----- | ----- |
 | TierIV Traffic Simulator | ------ | ----- | ------ | ------ | ----- | ----- |
-| SVL | X | X | X | X | X | X |
-| CARLA | X | X | X | X | X | X |
-| RoSi | X | X | X | - | X | X |
+| SVL | X | - | X | X | X | X | X |
+| CARLA | X | - | X | X | X | X | X |
+| RoSi | X | X | X | X | - | X | X |
 
 ## Scenario formats
 
