@@ -18,7 +18,7 @@
 | TierIV Traffic Simulator | Simplified simulator for simulating a traffic flow in urban area.  Traffic simulator has a C++ API for controlling NPCs behaviour in the scenario that can be used by Scenario Runner to execute the scenario | https://tier4.github.io/scenario_simulator_v2/design/TrafficSimulator/ | X | - |
 | SVL | SVL is one of the most mature simulators available. It provides integration with Apollo Auto platform and Autoware platform, as well as communication interfaces with ROS/ROS2. Simulation is based on Unity Engine and has simulation of all the sensors required in autonomous driving research implemented.   | https://www.svlsimulator.com/ | X | - |
 | CARLA | Carla is one of the most popular simulators for autonomous driving research. It has flexible API for all aspects of simulations (traffic generation, pedestrians behaviour, sensors etc.). Carla provides simulation of multiple sensors, hardware in the loop integration and ROS interface. Big advantage of CARLA simulator is availability of high number of digital assets (urban layouts, vehicles, buildings) that can be used freely.  | https://carla.org/ | - | - |
-| RoSi | - | https://robotec.ai/ | X | X |
+| RoSi | RoSi is an entire simulation platform for E2E validation and testing of Autonomous vehicles. Its part is Unity based simulation with high performance ROS2 communication and optimized simulation of multiple ego-vehicles. Main focus of RoSi simulation platform is simulation of confined areas use cases | https://robotec.ai/ | X | X |
 
 ### Sensors : 
 
