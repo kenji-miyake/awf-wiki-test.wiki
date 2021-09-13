@@ -4,10 +4,10 @@
 
 ## Scenario Runners
 
-| Tool name | Supported scenario formats | Communication interfaces | ----- |
-| ------ | ------ | ----- | ----- |
-| TierIV scenario_simulator_v2 | ------ | ----- | ----- |
-| PolyVerif | SCENIC, Python | ----- | ----- |
+| Tool name | Supported scenario formats | Communication interfaces | GUI | Cloud deployment |
+| ------ | ------ | ----- | ----- | ----- |
+| TierIV scenario_simulator_v2 | ------ | ----- | ----- | ----- |
+| PolyVerif | SCENIC, Python | ----- | ----- | ----- |
 
 ## Simulators
 
