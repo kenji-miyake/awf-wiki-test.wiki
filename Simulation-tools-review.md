@@ -16,9 +16,9 @@
 | Tool name | Description |  Link | ROS2 Support | Multiple Ego-vehicles |
 | ------ | ------ | ----- | ----- | ----- |
 | TierIV Traffic Simulator | - | - | X | - |
-| SVL | - | - | X | - |
-| CARLA | - | - | - | - |
-| RoSi | - | - | X | X |
+| SVL | - | https://www.svlsimulator.com/ | X | - |
+| CARLA | - | https://carla.org/ | - | - |
+| RoSi | - | https://robotec.ai/ | X | X |
 
 ### Sensors : 
 
