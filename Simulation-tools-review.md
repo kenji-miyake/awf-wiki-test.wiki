@@ -15,7 +15,7 @@
 
 | Tool name | Description |  Link | ROS2 Support | Multiple Ego-vehicles |
 | ------ | ------ | ----- | ----- | ----- |
-| TierIV Traffic Simulator | - | https://tier4.github.io/scenario_simulator_v2/design/TrafficSimulator/ | X | - |
+| TierIV Traffic Simulator | Simplified simulator for simulating a traffic flow in urban area.  Traffic simulator has a C++ API for controlling NPCs behaviour in the scenario that can be used by Scenario Runner to execute the scenario | https://tier4.github.io/scenario_simulator_v2/design/TrafficSimulator/ | X | - |
 | SVL | - | https://www.svlsimulator.com/ | X | - |
 | CARLA | - | https://carla.org/ | - | - |
 | RoSi | - | https://robotec.ai/ | X | X |
