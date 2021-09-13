@@ -17,7 +17,7 @@
 | ------ | ------ | ----- | ----- | ----- |
 | TierIV Traffic Simulator | Simplified simulator for simulating a traffic flow in urban area.  Traffic simulator has a C++ API for controlling NPCs behaviour in the scenario that can be used by Scenario Runner to execute the scenario | https://tier4.github.io/scenario_simulator_v2/design/TrafficSimulator/ | X | - |
 | SVL | - | https://www.svlsimulator.com/ | X | - |
-| CARLA | - | https://carla.org/ | - | - |
+| CARLA | Carla is one of the most popular simulators for autonomous driving research. It has flexible API for all aspects of simulations (traffic generation, pedestrians behaviour, sensors etc.). Carla provides simulation of multiple sensors, hardware in the loop integration and ROS interface. Big advantage of CARLA simulator is availability of high number of digital assets (urban layouts, vehicles, buildings) that can be used freely.  | https://carla.org/ | - | - |
 | RoSi | - | https://robotec.ai/ | X | X |
 
 ### Sensors : 
