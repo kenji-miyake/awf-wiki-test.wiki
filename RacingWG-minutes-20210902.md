@@ -24,15 +24,15 @@ Track environments that we are targeting (CL, EVGrandPrix)
 * evGrandprix Series
     * Sep 13-17 event in Lafayette
     * Propose ROS2/Autoware training session at the event (Larry)
-Josh will confirm availability that week
+      * Josh will confirm availability that week
     * Need to review Racing ODD definition to ensure coverage
 * IAC Update
     * Teams are no longer using onboard CAN channels on the ADLink ECU
     * All changes by Clemson and IAC Base SW WG will not get merged back  into Autoware
-Clemson: code quality issues, but should consider how to leverage/implement some of the functionality they developed in Autoware
-Race control interface
-Multi-gear shift control
-IAC Base SW WG: used Auburn code that overlaps functionality in TierIV new architecture proposal
+    * Clemson: code quality issues, but should consider how to leverage/implement some of the functionality they developed in Autoware
+      * Race control interface
+      * Multi-gear shift control
+    * IAC Base SW WG: used Auburn code that overlaps functionality in TierIV new architecture proposal
     * IAC Tickets (CJ to reach out to Jack to get tickets for everyone interested)
       * Josh, Steve and David need tickets
       * CJ, Larry, Johannes have
