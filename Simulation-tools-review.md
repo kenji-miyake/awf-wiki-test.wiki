@@ -6,7 +6,7 @@
 
 | Tool name | Supported scenario formats | Communication interfaces | GUI | Cloud deployment |
 | ------ | ------ | ----- | ----- | ----- |
-| TierIV scenario_simulator_v2 | TierIV format, OpenScenario 1.0 | ----- | ----- | ----- |
+| TierIV scenario_simulator_v2 | TierIV format, OpenSCENARIO 1.0 | ----- | ----- | ----- |
 | PolyVerif | SCENIC, Python | ----- | ----- | ----- |
 
 ## Simulators
