@@ -37,7 +37,7 @@
 
 | Simulator | LIDAR (Rotating) | LIDAR (Directional) |  GNSS | Camera | RADAR | IMU | CAN | 
 | ------ | ------ | ----- | ------ | ------ | ----- | ----- | ----- |
-| TierIV Traffic Simulator | ------ | ----- | ------ | ------ | ----- | ----- |
+| TierIV Traffic Simulator | n/a | n/a | n/a | n/a | n/a | n/a |
 | SVL | X | X | X | X | X | X | X |
 | CARLA | X | - | X | X | X | X | X |
 | RoSi | X | X | X | X | - | X | X |
