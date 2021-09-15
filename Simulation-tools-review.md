@@ -8,7 +8,7 @@
 
 | Tool name | Supported scenario formats | Communication interfaces | GUI | Cloud deployment |
 | ------ | ------ | ----- | ----- | ----- |
-| TierIV scenario_simulator_v2 | TierIV format, OpenSCENARIO 1.0 | ZeroMQ | ----- | ----- |
+| TierIV scenario_simulator_v2 | TierIV format, OpenSCENARIO 1.0 | ZeroMQ | available | available |
 | PolyVerif | SCENIC, Python | PythonAPI (SVL) | ----- | ----- |
 | SVL Simulator | VSE, Python, SCENIC, Tier IV (tbd), MSDL (tbd) | PythonAPI (SVL) | ----- | in development |
 
