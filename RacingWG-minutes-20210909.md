@@ -16,32 +16,21 @@
 
 ### Action Points
 
-* Autoware.Auto Status Update (Bonolo)
-    * F1TENTH Merge into Autoware.Auto
-      * Need to follow-up with Jacob on supporting Jilada with merge topics he worked on (not yet responding to slack/email messages)
-      * Autocore (Shark) and Gaia (Josh) should be able to support F1TENTH via FTE
-    * Localization Algm Dev
-      * SW does not have the resources to work on this topic
-      * Issue will be created to look into integration of 3rd party solutions
-      * Need to add details of environments to be addressed in the issue (e.g. typical F1TENTH track, Circuit Launch track)
-    * Core/Universe Update
-      * Restructuring of Autoware.Auto repository
-      * Core packages validated by AWF against targeted ODDs
-      * Universe will leverage core but allow for additional packages to be supported with less stringent requirements
-      * Core/Univ will be implemented in Cargo MS8 (timing is still tbd due to Cargo demo changes, but currently targeted for Nov-Dec)
-    * Setup meeting to review F1TENTH milestones (CJ, Bonolo, Johannes, Jack, Jilada, Shark)
-* Racing ODD next steps in ODD WG (CJ)
-    * Expect work to start in ODD WG within the next month on next level detail on the Racing ODD scenarios
-* Japan AI Challenge Update (CJ)
-    * Proposal to base challenge on using LGSLV IMS
-    * Potential issue with Lanelet2 maps?
-      * Igata-san has reached out to Steve to confirm issue
-* IAC Event Planning (Larry/Joe)
-    * Joe/Larry meeting tomorrow to work on plan and will update next week
-    * No resources identified/available to setup track
-    * Follow-up meeting early next week to discuss plans
-* Recap of CARMA sync with Leidos (Larry/Johannes)
-    * Open to sharing code developed under CARMA1TENTH project
-    * Larry will reach out to start process of getting access to code
-    * Follow-up targeted for after IAC
+
+* F1TENTH merge into Autoware.Auto status update
+    * Jilada working the issues and targeting end of Sept for completion
+    * Larry investigating additional resources which may open up in one month as other projects complete
+    * Bonolo has posted issues/assignments in the Racing WG Slack channel (team needs to review and provide feedback on requirements)
+* Evgrandprix event sync
+    * Targeting ROS2/Autoware workshop on Sept 16
+    * Larry and Jack on site
+(fyi Joe’s ROS 2 TSC is 6-7:30PM EDT Sept 16. If that conflicts, Joe can pre-record for this)
+
+
+* IAC October 23rd event plan
+    * Gina & Joe got Autoware Foundation its own 7m x 13m (23’ x 44’) space at event for promotion
+    * Confirm attendees from AWF org and members for Oct 22/23
+    * How do we plan to use space to promote Autoware Foundation and open source? Can include Open Robotics & Eclipse Foundation
+* Upcoming meeting with DOT/Carma on CARMA1TENTH
+Align on agenda/topics to discuss
 
