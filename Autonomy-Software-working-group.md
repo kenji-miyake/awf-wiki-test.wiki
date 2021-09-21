@@ -2,8 +2,9 @@ The Autonomy Software Working Group is responsible for the overall architecture 
 
 # Working group leaders
 
-- [Josh Whitley](https://discourse.ros.org/u/JWhitleyWork) (The Autoware Foundation)
-
+-  Ryohsuke Mitsudome (The Autoware Foundation, TSC Chair)
+- Bonolo Mathibela (The Autoware Foundation, Project Manager)
+- Contributors [list](https://docs.google.com/spreadsheets/d/1j0SeCbPr3Kh1dY1n0P96QFP-CJLfZcBFTEp1g9nXE2c/edit?usp=sharing)
 
 # Working group goals
 
@@ -20,9 +21,16 @@ The goals of the Autonomy Software Working Group are:
 
 ## Autonomous Valet Parking hackathon and demonstration
 
-The main activity the ASWG is currently undertaking is the creation of Autonomous Valet Parking (AVP) functionality in Autoware.Auto, with the goal of demonstrating this functionality in April, 2020.
-For details of this activity, see [the dedicated AVP hackathon and demonstration wiki page](ASWG-Autonomous-Valet-Parking-hackathon-and-demonstration).
+The first completed ODD was the creation of Autonomous Valet Parking (AVP) functionality in Autoware.Auto.
+For details of this activity, see [the dedicated AVP hackathon and demonstration wiki page](ASWG-Autonomous-Valet-Parking-hackathon-and-demonstration). To run the demos visit [our documentation page](https://autowarefoundation.gitlab.io/autoware.auto/AutowareAuto/avpdemo.html).
 
+## Autonomous Cargo Delivery demonstration
+The main activity the ASWG is currently undertaking is the creation of Autonomous cargo delivery functionality, with the goal of demonstrating in December 2021. 
+- Cargo ODD [vehicle platform progress](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1203)
+- Cargo ODD [data gathering progress](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1141)
+- Cargo ODD [architecture](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1117)
+- Cargo ODD [feature list](https://docs.google.com/document/d/1KJis_1HLp-h5-6t5QK03s81dja6bBbuvcpgTXnw433Q/edit?usp=sharing)
+- Cargo ODD [work breakdown structure](https://docs.google.com/drawings/d/1K0coSBBSRPp9ggQQSm0mEWkfhROw9J7TK2T6_e_djMg/edit?usp=sharing)
 
 ## ASWG Work Items
 
