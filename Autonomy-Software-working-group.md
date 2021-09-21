@@ -4,7 +4,7 @@ The Autonomy Software Working Group is responsible for the overall architecture 
 
 -  Ryohsuke Mitsudome (The Autoware Foundation, TSC Chair)
 - Bonolo Mathibela (The Autoware Foundation, Project Manager)
-- Contributors [list](https://docs.google.com/spreadsheets/d/1j0SeCbPr3Kh1dY1n0P96QFP-CJLfZcBFTEp1g9nXE2c/edit?usp=sharing)
+- Autoware.Auto contributors [list](https://docs.google.com/spreadsheets/d/1j0SeCbPr3Kh1dY1n0P96QFP-CJLfZcBFTEp1g9nXE2c/edit?usp=sharing)
 
 # Working group goals
 
