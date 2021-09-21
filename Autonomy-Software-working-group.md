@@ -31,6 +31,7 @@ The main activity the ASWG is currently undertaking is the creation of Autonomou
 - Cargo ODD [architecture](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1117)
 - Cargo ODD [feature list](https://docs.google.com/document/d/1KJis_1HLp-h5-6t5QK03s81dja6bBbuvcpgTXnw433Q/edit?usp=sharing)
 - Cargo ODD [work breakdown structure](https://docs.google.com/drawings/d/1K0coSBBSRPp9ggQQSm0mEWkfhROw9J7TK2T6_e_djMg/edit?usp=sharing)
+- Cargo ODD [pointcloud map and overhead route](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/162)
 
 ## ASWG Work Items
 
