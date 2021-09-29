@@ -39,6 +39,10 @@ Defined list of scenarios for CargoODD:
 - [Use cases definitions](https://docs.google.com/spreadsheets/d/1aXBVfG2ZS0ZpdrXneD9oKcIVJPP_2C3MuwQoo0uIPTU/edit#gid=114147103)
 - [Scenarios](https://gitlab.com/autowarefoundation/operational-design-domains/-/tree/master/cargo_delivery/scenarios)
 
+Requirements for metrics :
+
+- [Metrics requirements] (https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/Simulation---metrics)
+
 # Meeting minutes
 
 - [2021/05/26](SimWG-minutes-20210526)
