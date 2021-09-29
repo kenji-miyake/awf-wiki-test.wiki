@@ -41,7 +41,7 @@ Defined list of scenarios for CargoODD:
 
 Requirements for metrics :
 
-- [Metrics requirements] (https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/Simulation---metrics)
+- [Metrics requirements](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/Simulation---metrics)
 
 # Meeting minutes
 
