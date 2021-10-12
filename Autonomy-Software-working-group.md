@@ -28,9 +28,11 @@ For details of this activity, see [the dedicated AVP hackathon and demonstration
 The main activity the ASWG is currently undertaking is the creation of Autonomous cargo delivery functionality, with the goal of demonstrating in December 2021. 
 - Cargo ODD [vehicle platform progress](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1203)
 - Cargo ODD [data gathering progress](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1141)
+- Cargo ODD [simulation environment creation](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1365)
 - Cargo ODD [architecture](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1117)
 - Cargo ODD [feature list](https://docs.google.com/document/d/1KJis_1HLp-h5-6t5QK03s81dja6bBbuvcpgTXnw433Q/edit?usp=sharing)
 - Cargo ODD [work breakdown structure](https://docs.google.com/drawings/d/1K0coSBBSRPp9ggQQSm0mEWkfhROw9J7TK2T6_e_djMg/edit?usp=sharing)
+- Autoware.Auto [contributors list](https://docs.google.com/spreadsheets/d/1j0SeCbPr3Kh1dY1n0P96QFP-CJLfZcBFTEp1g9nXE2c/edit?usp=sharing)
 - Cargo ODD [pointcloud map](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/162#note_682809266) and [overhead route](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/162#note_682811734)
 
 ## ASWG Work Items
