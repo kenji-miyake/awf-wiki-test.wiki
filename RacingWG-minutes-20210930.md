@@ -1,6 +1,6 @@
 ## Attendees
 
-* Christian Joahn (Tier.IV)
+* Christian John (Tier.IV)
 * Johannes Betz (University of Pennsylvania)
 * Jack Silberman (UCSD)
 * Steve Lemke (SVL Simulator)
@@ -16,6 +16,5 @@
 * Issues Update
    * Testing of serial driver replacement of UDP driver failing
    * Vehicle interface requires 
-
-
-
+   * Jacob not familiar with how to test vehicle interface Resource plan
+   * Josh replacement expected to be announced at next TSC
