@@ -2,7 +2,7 @@ The Racing Working Group was established to lead the development of the integrat
 
 # Working group leaders
 
-* Christian John (Tier.IV)
+* [Christian John](https://www.linkedin.com/in/christianjohn1/) (Tier.IV)
 * [Johannes Betz](https://joebetz.science/) (University of Pennsylvania)
 
 # Working group goals
