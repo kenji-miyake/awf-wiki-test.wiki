@@ -9,7 +9,9 @@
 * Bonolo (Autoware Foundation)
 * Mitsudome (Tier.IV)
 
+**Minutes** John Christian / Johannes Betz
 
+## Action Points
 * Milestones/Issues Update
   * Reviewed the progress/status of the existing issues related to merge of F1TENTH fork into Autoware.Auto
   * Discussed creating re-prioritizing issues based on blocking items for enablement of the Univ training program
