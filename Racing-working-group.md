@@ -60,9 +60,11 @@ For more information and current works-in-progress, see the milestones and corre
 * [2021/07/29](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/RacingWG-minutes-20210729)
 
 
-# 
+# Get Started on Autonomous Racing
 
-The Racing Working Group is meeting every Thursday virtually where you can join via Zoom. Have a look in the [Autoware Calender](https://calendar.google.com/calendar/u/0/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30@group.calendar.google.com&ctz=Asia/Tokyo) to get the times of the meeting.
+Autonomous Racing is a special application in the field of autonomous driving. Different researchers around the world developed algorithms for driving autonomously at the dynamic limits. To get started in the field of autonomous racing we are recommending the following literature and code repositories:
+
+* [What we can learn from autonomous racing?](https://www.researchgate.net/publication/327892743_What_can_we_learn_from_autonomous_level-5_motorsport_chassistech_plus). This paper gives a high-level overview why autonomous motorsport is interesting for R&D. This explains both the challenges and 
 
 # How to participate
 
