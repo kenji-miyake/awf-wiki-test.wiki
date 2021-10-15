@@ -69,8 +69,8 @@ Autonomous Racing is a special application in the field of autonomous driving. D
 * [Optimal Raceline Generation](https://github.com/TUMFTM/global_racetrajectory_optimization). A racecar needs to follow an optimal raceline to be as fast as possible. This repository includes an optimization algorithm for a minim curvature and minimum time optimization.
 
 * Racetrack Database: To run an autonomous vehicle on a racetrack you need to have data about the racetrack layout. We provide the racetrack layouts (2D representation) of international racetracks for normal scaled vehicle and 1:10 vehicles:
-   * [Racetrack Database (Normal Scale)](https://github.com/TUMFTM/racetrack-database).
-   * [Racetrack Database (1:10 Scale)](https://github.com/f1tenth/f1tenth_racetracks).
+   * [Racetrack Database (Normal Scale)](https://github.com/TUMFTM/racetrack-database)
+   * [Racetrack Database (1:10 Scale)](https://github.com/f1tenth/f1tenth_racetracks)
 
 # How to participate
 
