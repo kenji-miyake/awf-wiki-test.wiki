@@ -1,5 +1,4 @@
 ## Attendees
-
 * Christian John (Tier.IV)
 * Johannes Betz (University of Pennsylvania)
 * Steve Lemke (SVL Simulator)
