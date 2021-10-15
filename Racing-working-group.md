@@ -41,7 +41,7 @@ For more information and current works-in-progress, see the milestones and corre
 
 * [Racing ODD Definition](https://drive.google.com/file/d/1ksGOQ9U5y19nQmZ5Vx73CHHhgTwFX2fq/view?usp=sharing): This file includes a high level definition of what we need to take care about when it comes to autonomous racing with Autoware.Auto. We define the possible physical infrastructures, operation limits, possible objects to detect etc. This is compliant to other Autoware.Auto ODDs and creates a machine readable file for the automatic generation of test scenarios. 
 
-* [Racing in SVL Simulator](https://drive.google.com/file/d/1ksGOQ9U5y19nQmZ5Vx73CHHhgTwFX2fq/view?usp=sharing): The SVL simulator enables the simulation of racing vehicles (F1TENTH, IAC racecar) as well es different racetrack environments (Indianapolis Motor Speedway, Indianapolis Motor Speedway 1:10 scale, DiY Robocar Circuit Launch)
+* [Racing in SVL Simulator](https://www.svlsimulator.com/): The SVL simulator enables the simulation of racing vehicles (F1TENTH, IAC racecar) as well es different racetrack environments (Indianapolis Motor Speedway, Indianapolis Motor Speedway 1:10 scale, DiY Robocar Circuit Launch)
 
 * [WORK IN PROGRESS: Autoware.Auto for F1TENTH](https://gitlab.com/f1tenth-official/AutowareAuto/-/tree/f1tenth_dev): This is the development repository for Autoware.Auto on F1TENTH that includes all necessary files. This repository is under heavy development and currently in the Status "Work in Progress".
 
@@ -59,6 +59,10 @@ For more information and current works-in-progress, see the milestones and corre
 * [2021/08/05](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/RacingWG-minutes-20210805)
 * [2021/07/29](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/RacingWG-minutes-20210729)
 
+
+# 
+
+The Racing Working Group is meeting every Thursday virtually where you can join via Zoom. Have a look in the [Autoware Calender](https://calendar.google.com/calendar/u/0/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30@group.calendar.google.com&ctz=Asia/Tokyo) to get the times of the meeting.
 
 # How to participate
 
