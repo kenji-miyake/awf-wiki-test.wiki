@@ -64,6 +64,8 @@ For more information and current works-in-progress, see the milestones and corre
 
 Autonomous Racing is a special application in the field of autonomous driving. Different researchers around the world developed algorithms for driving autonomously at the dynamic limits. To get started in the field of autonomous racing we are recommending the following literature and code repositories:
 
+* [Learn to Drive (and Race!) Autonomous Vehicles?](https://www.youtube.com/watch?v=cb2ogjrp6u4&list=PL7rtKJAz_mPfco1w8SBygmroa27TyFSLy&index=1). This education lecture was made for the Embedded Systems Week 2021 and gives a short introduction about Autonomous Driving and Racing. [Code is provided](https://github.com/f1tenth/ESweek2021_educationclassA3) for three different algorithms that will race an F1TENTH car in the F1TENTH gym.
+
 * [What we can learn from autonomous racing?](https://www.researchgate.net/publication/327892743_What_can_we_learn_from_autonomous_level-5_motorsport_chassistech_plus). This paper gives a high-level overview why autonomous motorsport is interesting for R&D. This explains both the challenges and the opportunities we have by solving the problem of autonomous racing.
 
 * [Optimal Raceline Generation](https://github.com/TUMFTM/global_racetrajectory_optimization). A racecar needs to follow an optimal raceline to be as fast as possible. This repository includes an optimization algorithm for a minim curvature and minimum time optimization.
