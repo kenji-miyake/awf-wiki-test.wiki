@@ -3,7 +3,7 @@ The Open AD Kit working group will ...
 # Working group leaders
 
 - Matt Spencer (Arm)
-- To be voted in during the next meeting
+- David W (Ann Arbor Autonomous Vehicle Group)
 
 # Working group goals
 
