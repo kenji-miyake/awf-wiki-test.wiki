@@ -48,6 +48,7 @@ For more information and current works-in-progress, see the milestones and corre
 
 # Meeting minutes
 
+* [2021/11/04](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/RacingWG-minutes-20211104)
 * [2021/10/14](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/RacingWG-minutes-20211014)
 * [2021/10/07](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/RacingWG-minutes-20211007)
 * [2021/09/30](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/RacingWG-minutes-20210930)
