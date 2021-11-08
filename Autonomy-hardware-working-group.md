@@ -35,6 +35,17 @@ The Autonomy Hardware working group is currently working on
 
 For more information and current works-in-progress, see the minutes.
 
+# Autoware.Auto Supported Hardware List
+
+This document is created to describe and give additional information of the sensors and systems supported by Autoware.Auto software.
+
+All equipment listed in this document has available ROS2 drivers and is tested by one or more of the community members on the field in autonomous vehicle and robotics applications.
+
+The listed sensors and systems are not sold, developed or given direct technical support by the Autoware community. Having said that any ROS2 and Autoware related issue regarding the hardware usage could be asked using the community guidelines which found here: https://answers.ros.org/questions/ask/?tags=autoware
+
+- See [Autoware Auto Supported Hardware List](https://docs.google.com/document/d/1Q2hRkJ1y_smtogIYb0sQdOyot-01UpZV3DlGyGU1-Gs/)
+
+
 # Collection of Reference Hardware - *IN-PROGRESS*
 
 - See [Collection of Autoware Members Hardware Configurations](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/Collection-of-Autoware-Members-Hardware-Configuration)
