@@ -43,7 +43,7 @@ All equipment listed in this document has available ROS2 drivers and is tested b
 
 The listed sensors and systems are not sold, developed or given direct technical support by the Autoware community. Having said that any ROS2 and Autoware related issue regarding the hardware usage could be asked using the community guidelines which found here: https://answers.ros.org/questions/ask/?tags=autoware
 
-- See [Autoware Auto Supported Hardware List](https://docs.google.com/document/d/1Q2hRkJ1y_smtogIYb0sQdOyot-01UpZV3DlGyGU1-Gs/)
+- See [Autoware.Auto Supported Hardware List](https://docs.google.com/document/d/1Q2hRkJ1y_smtogIYb0sQdOyot-01UpZV3DlGyGU1-Gs/)
 
 
 # Collection of Reference Hardware - *IN-PROGRESS*
