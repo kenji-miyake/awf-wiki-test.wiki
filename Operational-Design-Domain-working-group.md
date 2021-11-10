@@ -39,10 +39,25 @@
 - Working group members have created the machine readable scenarios form the list and set them onto the [Gitlab repository](https://gitlab.com/autowarefoundation/operational-design-domains).
 - Tier IV has open-sourced [the scenario simulation framework](https://tier4.github.io/scenario_simulator_v2/) which is used in ODD WG including GUI scenario editor, scenario runner and the planning simulator. 
 
+# Scenario Tool Summary
+
+* [CI/CD pipeline] cloud
+    - For the official Autoware Foundation projects like Cargo Delivery
+    - [The user guide](https://drive.google.com/drive/folders/1axmfeoi3jfERe21H3Ghd9Dgw5w5vQ2sj) in the ODD working group Google Driver
+    - As it consumes AWS resource, the (batch) execution of the scenario simulation is managed by the ASWG lead.
+
+* [Scenario testing framework] local
+    * For other projects than the official Autoware Foundation projects like Cargo Delivery
+    * [The documentation of the Scenario Testing Framework](https://tier4.github.io/scenario_simulator_v2-docs/) (OSSed from Tier IV) is on GitHub
+        * [The GUI Scenario editor](https://scenario.tier4.jp/scenario_editor/restricted/). (You can create and export scenarios with this web interface.)
+(You can test run (preview) the scenarios you created and exported using the scenario editor.)
+        * You can install the framework (the primary tool for scenario generation in ODD working group) by following the tutorial page. ('**Build Instructions (Native mode)**' is recommended. One caveat is that you need Ubuntu 20.04 for this 'Native mode' installation of the scenario test runner, etc.)
+
 # Meeting minutes
 
 - (The dates are in Japanese Standard Time.)
-- 2021/11/09
+- 2021/11/16
+- [2021/11/09](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/177)
 - [2021/11/02](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/175)
 - [2021/10/26](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/174)
 - [2021/10/19](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/171)
