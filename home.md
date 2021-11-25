@@ -74,8 +74,8 @@ The currently active working groups are:
 - [Autonomy hardware working group](autonomy-hardware-working-group) (core working group for hardware)
 - [Operational Design Domain working group](operational-design-domain-working-group) (working group for specifying where and how Autoware can operate)
 - [Simulation working group](Simulation-working-group)
-- [Racing working group](Racing working group)
-- [Open AD Kit working group](open ad kit/Open AD Kit working group)
+- [Racing working group](Racing-working-group)
+- [Open AD Kit working group](open-ad-kit/Open-AD-Kit-working-group)
 
 Some working groups are currently inactive. While inactive, their subject area is covered by one of the existing working groups.
 A working group may be reactivated if its topics begin swamping another working group's time.
